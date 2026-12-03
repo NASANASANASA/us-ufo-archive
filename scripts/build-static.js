@@ -7,7 +7,7 @@ const recordRelations = require('../assets/record-relations.js');
 
 const root = path.resolve(__dirname, '..');
 const siteUrl = (process.env.SITE_URL || 'https://uap-archives.org').replace(/\/$/, '');
-const assetVersion = '20261124-network1';
+const assetVersion = '20261203-indexing1';
 const dutch = require('../assets/locale-nl.json');
 const polish = require('../assets/locale-pl.json');
 const extraLocales = {nl: dutch, pl: polish};
@@ -1294,10 +1294,17 @@ function structuredSummary(doc, lang) {
   if (lang === 'en') {
     return `This record is a ${type} UAP-related asset released by ${agency} in ${release}. The ${dateLabel.toLowerCase()} is listed as ${date}, and the incident location is listed as ${location}. This page preserves the official source link, original description, and structured metadata.`;
   }
+  if (lang === 'pt') return `Este registro é um arquivo relacionado a UAP em formato ${type}. Órgão responsável: ${agency}. ${release}. ${dateLabel}: ${date}. Local do incidente: ${location}. A página contém o link para a fonte oficial, a descrição traduzida e os principais metadados.`;
+  if (lang === 'fr') return `Cette fiche présente un fichier relatif aux UAP au format ${type}. Organisme responsable : ${agency}. ${release}. ${dateLabel} : ${date}. Lieu de l’incident : ${location}. Elle contient le lien vers la source officielle, la description traduite et les principales métadonnées.`;
+  if (lang === 'de') return `Dieser Eintrag enthält eine UAP-bezogene Datei im Format ${type}. Veröffentlichende Stelle: ${agency}. ${release}. ${dateLabel}: ${date}. Ereignisort: ${location}. Die Seite enthält den Link zur offiziellen Quelle, die übersetzte Beschreibung und die wichtigsten Metadaten.`;
+  if (lang === 'ru') return `Это материал об UAP в формате ${type}. Организация: ${agency}. ${release}. ${dateLabel}: ${date}. Место события: ${location}. На странице представлены ссылка на официальный источник, перевод описания и основные метаданные.`;
+  if (lang === 'ko') return `이 기록은 ${agency}에서 ${release}에 공개한 ${type} 형식의 UAP 관련 자료입니다. ${dateLabel}: ${date}. 사건 장소: ${location}. 이 페이지에는 공식 출처 링크, 번역된 설명 및 주요 메타데이터가 포함되어 있습니다.`;
+  if (lang === 'ar') return `هذه مادة متعلقة بظواهر UAP بصيغة ${type}، نشرتها ${agency} ضمن ${release}. ${dateLabel}: ${date}. موقع الحادثة: ${location}. تتضمن الصفحة رابط المصدر الرسمي والوصف المترجم والبيانات الوصفية الأساسية.`;
   if (lang === 'zh-Hant') {
     return `${agency}在${release}公開的 ${type} 類型 UAP 相關檔案。${dateLabel}：${date}；事件地點：${location}。本頁保留官方來源連結、翻譯說明與主要元資料。`;
   }
-  return `${agency}在${release}公开的 ${type} 类型 UAP 相关档案。${dateLabel}：${date}；事件地点：${location}。本页保留官方来源链接、翻译说明与主要元数据。`;
+  if (lang === 'zh-Hans') return `${agency}在${release}公开的 ${type} 类型 UAP 相关档案。${dateLabel}：${date}；事件地点：${location}。本页保留官方来源链接、翻译说明与主要元数据。`;
+  throw new Error(`Missing structured summary translation: ${lang}`);
 }
 
 function seoRecordTitle(doc, lang, title) {
@@ -1594,6 +1601,7 @@ function footerHtml(prefix, lang) {
   return `<footer>
     <div><b>${esc(text[lang].home)}</b><span>${esc(text[lang].notice)}</span></div>
     <nav class="footer-links" aria-label="Site policies">
+      <a href="${prefix}${lang}/archive-text/">${esc(text[lang].all)}</a>
       <a href="${prefix}${lang}/about/">${esc(labels.about)}</a>
       <a href="${prefix}${lang}/privacy/">${esc(labels.privacy)}</a>
       <a href="${prefix}${lang}/contact/">${esc(labels.contact)}</a>
@@ -1930,9 +1938,15 @@ function archiveFallbackLabel(lang) {
 }
 
 function buildTextArchive(docs, lang) {
+  const l = text[lang];
   const ordered = [...docs].sort((a, b) => b.release.localeCompare(a.release));
-  return pageShell({lang, title:`${text[lang].all} · ${text[lang].home}`, description:(seoText[lang] || seoText.en).homeDescription, canonicalPath:`/${lang}/archive-text/`, depth:2,
-    body:`<main class="static-main"><section class="static-panel text-archive"><h1>${esc(text[lang].all)}</h1><div class="static-list">${ordered.map(doc => `<a class="static-row" href="../records/${doc.slug}/"><strong>${esc(langTitle(doc, lang))}</strong></a>`).join('\n')}</div></section></main>`});
+  const releases = [...new Set(ordered.map(doc => doc.release))];
+  const canonicalPath = `/${lang}/archive-text/`;
+  const description = (seoText[lang] || seoText.en).homeDescription;
+  const rows = group => group.map(doc => `<a class="static-row" href="../records/${doc.slug}/"><strong>${esc(langTitle(doc, lang))}</strong><span>.${esc(doc.type)}</span></a>`).join('\n');
+  return pageShell({lang, title:`${l.all} · ${l.home}`, description, canonicalPath, depth:2,
+    schema:[collectionSchema(lang,l.all,description,canonicalPath,ordered),breadcrumbSchema(lang,[{name:l.home,path:`/${lang}/`},{name:l.all,path:canonicalPath}])],
+    body:`<main class="static-main"><section class="static-panel text-archive"><h1>${esc(l.all)}</h1><p>${docs.length} ${esc(l.records)}</p><nav class="text-archive-releases" aria-label="${esc(l.release)}">${releases.map(release => `<a href="#${slug(release)}">${esc(releaseLabel(release,lang))}</a>`).join('\n')}</nav>${releases.map(release => {const group=ordered.filter(doc=>doc.release===release);return `<section id="${slug(release)}" class="text-archive-release"><h2>${esc(releaseLabel(release,lang))} · ${group.length}</h2><div class="static-list">${rows(group)}</div></section>`}).join('\n')}</section></main>`});
 }
 
 function buildInteractiveHome(lang, template, docs) {
