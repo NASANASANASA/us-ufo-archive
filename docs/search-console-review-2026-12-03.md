@@ -27,3 +27,11 @@ URL Inspection of `/zh-Hans/archive-text/` showed discovered but not indexed, no
 Validation is implemented by `scripts/check-search-console-repairs.py` alongside the existing link, network-loading, relation, media-schema, download, and language checks. Improving internal discovery and language consistency does not guarantee Google's indexing decisions or an immediate report update.
 
 References: [crawlable HTML links](https://developers.google.com/search/docs/crawling-indexing/links-crawlable), [sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap), [video indexing](https://developers.google.com/search/docs/appearance/video).
+
+## Completion after interruption — December 5
+
+The website change was deployed as commit `374e1861e071fa7f4002cfbfe84d1fbe88b9e0de`. GitHub Pages reported the deployment built successfully. A production comparison checked 37 resources byte for byte against the validated local files: all 13 homepages, all 13 complete directories, six corrected-language record samples, both sitemaps, stylesheet, data version, and PR055.
+
+On December 5, Search Console accepted the main sitemap resubmission and displayed the submission date as December 5. URL Inspection accepted the indexing request for `/zh-Hans/archive-text/` and confirmed that it was added to the priority crawl queue. These confirmations do not mean the directory is already indexed. The unchanged video sitemap remained successful, with a December 1 last-read date.
+
+A fresh page report still showed the November 27 figures above. The updated 28-day web text performance period, November 5–December 2, showed 26 clicks, 84 impressions, 31% CTR, and average position 9.3. This overlaps the earlier window and must not be presented as a measured effect of the changes.
