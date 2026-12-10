@@ -1,0 +1,28 @@
+{
+  "baselineExport": "docs/search-console-crawled-2026-12-10.json",
+  "reportUpdated": "2026-12-07",
+  "selectedOn": "2026-12-10",
+  "selection": "One example per available language and media type, then the shortest official descriptions; no cause of non-indexing is presumed.",
+  "paths": [
+    "/ja/records/dow-uap-d075-mission-report-gulf-of-aden-july-2024/",
+    "/es/records/dow-uap-pr080-20-october-2020-callsign-callsign-observes-uap/",
+    "/en/records/nasa-uap-d003-gemini-7-transcript-1965/",
+    "/de/records/fbi-photo-b004/",
+    "/pt/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+    "/ar/records/fbi-photo-b003/",
+    "/fr/records/dow-uap-pr083-7-october-2020-callsign-observes-uap/",
+    "/zh-Hant/records/dow-uap-d064-mission-report-iran-november-2020/",
+    "/zh-Hans/records/dow-uap-pr034-unresolved-uap-report-greece-october-2023/",
+    "/ja/records/fbi-photo-a001/",
+    "/en/records/nasa-uap-d012-mercury-atlas-8-audio-excerpt-october-3-1962/",
+    "/ja/records/38-143685-box-incident-summaries-101-172/",
+    "/ja/records/dow-uap-d048-department-of-the-air-force-report-1996/",
+    "/en/records/341-110448-records-relating-to-the-collection-and-dissemination-of-intelligence-1948-1955-ts-cont-no-2-2-5300-2-5399/",
+    "/ar/records/nasa-uap-d022-gemini-9-debriefing-1966/",
+    "/ja/records/cia-uap-015-project-blue-book-special-report-no-14-analysis-of-reports-of-unidentified-aerial-objects/",
+    "/ja/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+    "/en/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/",
+    "/ja/records/nasa-uap-d016-preliminary-gemini-4-crew-debriefing-part-i-1965/",
+    "/es/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/"
+  ]
+}

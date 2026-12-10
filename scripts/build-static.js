@@ -4,10 +4,11 @@ const recordFormat = require('../assets/record-format.js');
 const sitemapDates = require('./sitemap-dates.js');
 const officialDownload = require('../assets/official-download.js');
 const recordRelations = require('../assets/record-relations.js');
+const searchContent = require('./record-search-content.js');
 
 const root = path.resolve(__dirname, '..');
 const siteUrl = (process.env.SITE_URL || 'https://uap-archives.org').replace(/\/$/, '');
-const assetVersion = '20261203-indexing1';
+const assetVersion = '20261210-content1';
 const dutch = require('../assets/locale-nl.json');
 const polish = require('../assets/locale-pl.json');
 const extraLocales = {nl: dutch, pl: polish};
@@ -21,6 +22,8 @@ const langPathPattern = new RegExp(`^/(${generatedDirs.join('|')})(/|$)`);
 const langMenuCodes = {pl: 'pl', nl: 'nl', en: 'en', ja: 'ja', es: 'es', 'zh-Hans': 'cn', 'zh-Hant': 'tw', pt: 'pt', ru: 'ru', fr: 'fr', de: 'de', ko: 'ko', ar: 'ar'};
 
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+const indexingPilot = new Set(JSON.parse(read('assets/indexing-pilot-2026-12-10.json')).paths);
+const ciaChineseText = JSON.parse(read('docs/translations/CIA-UAP-D027_zh.json'));
 const interfaceText = require('node:vm').runInNewContext(read('assets/i18n-ui.js') + '\nUI_TEXT');
 const recordDates = JSON.parse(read('assets/record-detail-dates.json')).records;
 const officialRelations = JSON.parse(read('assets/record-relations.json'));
@@ -1254,6 +1257,12 @@ function homeSeoTitle(lang) {
 }
 
 function metaDescription(doc, lang) {
+  const pathName = `/${lang}/records/${doc.slug}/`;
+  if (indexingPilot.has(pathName) || (assetCode(doc.id) === 'CIAUAPD027' && ciaChineseText.languages[lang])) {
+    const limit = lang.startsWith('zh-') ? 140 : ['ja','ko'].includes(lang) ? 160 : 240;
+    const excerpt = searchContent.sourceDescription(clean(doc.id).split(',')[0], langDescription(doc, lang), limit);
+    if (excerpt) return excerpt;
+  }
   const l = text[lang];
   const title = langTitle(doc, lang);
   const location = langLocation(doc, lang);
@@ -2087,6 +2096,7 @@ function buildRecordPage(doc, lang, docs) {
   const backHref = `../../../${lang}/#releases`;
   const backHandler = "try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){history.back();return false}}catch(e){}";
   const schema = recordSchemas(doc, lang, title, description, canonicalPath);
+  const fullText = assetCode(doc.id) === 'CIAUAPD027' ? searchContent.renderTranslation(ciaChineseText, lang) : '';
   const body = `<main class="static-main static-record">
     <section class="static-record-head">
       <a class="static-back-link" href="${esc(backHref)}" onclick="${backHandler}">← ${esc(l.backToList)}</a>
@@ -2113,7 +2123,7 @@ function buildRecordPage(doc, lang, docs) {
       <aside class="static-panel static-record-media">
         ${mediaPreview}
       </aside>
-    </section>
+    </section>${fullText ? '\n    ' + fullText : ''}
   </main>`;
   return pageShell({lang, title: `${seoRecordTitle(doc, lang, title)} · ${l.home}`, description, canonicalPath, body, depth: 3, schema});
 }
@@ -2197,7 +2207,9 @@ function staticMediaPreview(doc, lang, title, docs) {
     preview = `<div class="real-file"><b>.${esc(doc.type)}</b><span>${esc(title)}</span><small>${esc(blocked)}</small></div>`;
   }
   const coverNote = doc.previewKind === 'pdf-cover' ? `<small class="static-muted">${esc(coverPreviewLabel(lang))}</small>` : '';
-  const actions = [coverNote, downloadCurrent, downloadTranslation, openOfficial].filter(Boolean).join('\n          ');
+  const readFullText = assetCode(doc.id) === 'CIAUAPD027' && ciaChineseText.languages[lang]
+    ? `<a class="static-media-button" href="#record-full-text" data-full-text-link>${esc(searchContent.fullTextLabels(lang,ciaChineseText.sourcePages).link)}</a>` : '';
+  const actions = [coverNote, downloadCurrent, downloadTranslation, readFullText, openOfficial].filter(Boolean).join('\n          ');
   return `<div class="static-preview static-preview-${esc(doc.type.toLowerCase())}">
           ${preview}
         </div>

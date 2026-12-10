@@ -1,0 +1,21 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {sourceDescription,renderTranslation} = require('./record-search-content.js');
+const root = path.resolve(__dirname,'..');
+
+assert.equal(sourceDescription('ID','First paragraph.\n\nVideo Description: 00:00–00:05: detail.'),'ID — First paragraph.');
+assert.equal(sourceDescription('ID',''), '');
+assert.equal(sourceDescription('ID','A short source description.'), 'ID — A short source description.');
+const long = sourceDescription('ID','A word '.repeat(100));
+assert.ok(Array.from(long).length <= 260 && long.endsWith('…'));
+const unicode = sourceDescription('ID','🛸'.repeat(400));
+assert.ok(Array.from(unicode).length <= 260 && !/[\ud800-\udfff]/u.test(unicode));
+const fixture = {recordCode:'TEST',sourcePages:1,officialUrl:'https://example.test/?x="bad"',languages:{'zh-Hans':{notice:'Test',notesLabel:'Notes',pages:[{page:1,blocks:[{type:'p',text:'<script>alert("bad")</script>'},{type:'deleted',text:'Deleted original text'}],notes:['<img src=x onerror=bad>']}]}}};
+const rendered = renderTranslation(fixture,'zh-Hans');
+assert.ok(!rendered.includes('<script>') && !rendered.includes('<img src=x'));
+assert.ok(rendered.includes('&lt;script&gt;') && rendered.includes('<del>Deleted original text</del>'));
+assert.equal(renderTranslation(fixture,'en'),'');
+fixture.sourcePages=2;
+assert.throws(()=>renderTranslation(fixture,'zh-Hans'), /sequence/);
+console.log('PASS: source-only excerpts, paragraph boundaries, Unicode limits, HTML escaping, deletions and translation page validation.');

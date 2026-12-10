@@ -1,0 +1,348 @@
+{
+  "baselineExport": "docs/search-console-crawled-2026-12-10.json",
+  "reportUpdated": "2026-12-07",
+  "mode": "live",
+  "records": [
+    {
+      "url": "https://uap-archives.org/ja/records/dow-uap-d075-mission-report-gulf-of-aden-july-2024/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ja/records/dow-uap-d075-mission-report-gulf-of-aden-july-2024/",
+      "htmlLanguage": "ja",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-D075、ミッションレポート、アデン湾、2024 年 7 月 | 米国政府 PDF UFO/UAP記録 · UAP公開アーカイブ",
+      "metaDescription": "米国政府UFO/UAP公開アーカイブ記録：DOW-UAP-D075、ミッションレポート、アデン湾、2024 年 7 月。種類：.PDF。公開機関：戦争省。事件日：2024年7月14日。場所：アデン湾。公式ソース、メディア、関連記録を掲載。",
+      "officialDescriptionCharacters": 646,
+      "officialDescriptionSha256": "1d65dbbb0a5fc2a4dc729d90a805994f13191232c71bd68be8e0fa925c292b66",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/74496d062f088de5.jpg"
+      ],
+      "sourceSha256": "80eb036c7ebab468dbe518a03a54f567b4e7f67be131ff9dcf4bc88ed5589b3b"
+    },
+    {
+      "url": "https://uap-archives.org/es/records/dow-uap-pr080-20-october-2020-callsign-callsign-observes-uap/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/es/records/dow-uap-pr080-20-october-2020-callsign-callsign-observes-uap/",
+      "htmlLanguage": "es",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-PR080, \"20 de octubre de 2020 [CALLSIGN] [CALLSIGN] Observa UAP\" | Registro VID UFO/UAP del Gobierno de EE. UU. · Archivo público UAP",
+      "metaDescription": "Registro público UFO/UAP del Gobierno de EE. UU.: DOW-UAP-PR080, \"20 de octubre de 2020 [CALLSIGN] [CALLSIGN] Observa UAP\". Tipo: .VID. Agencia: Departamento de Guerra. Fecha: 20 de octubre de 2020. Lugar: CENTCOM. Incluye fuente oficial, vista multimedia y registros relacionados.",
+      "officialDescriptionCharacters": 3190,
+      "officialDescriptionSha256": "7da106965d597565994d63bd7bcb34cd4e9af18e88191f3eb1c831e7dba9d2e2",
+      "mediaSources": [
+        "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111720856/DOD_111720856.mp4"
+      ],
+      "sourceSha256": "5c1323f731e973d305c13b9377b8ded96771c4381efbf43e621a91c20b4c697b"
+    },
+    {
+      "url": "https://uap-archives.org/en/records/nasa-uap-d003-gemini-7-transcript-1965/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/en/records/nasa-uap-d003-gemini-7-transcript-1965/",
+      "htmlLanguage": "en",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "NASA-UAP-D003, Gemini 7 Transcript, 1965 | U.S. Government PDF UFO/UAP Record · UAP Public Archive",
+      "metaDescription": "U.S. government UFO/UAP public archive record: NASA-UAP-D003, Gemini 7 Transcript, 1965. Type: .PDF. Agency: NASA. Incident Date: December 5, 1965. Location: Low Earth Orbit. Includes official source link, media preview, and related records.",
+      "officialDescriptionCharacters": 837,
+      "officialDescriptionSha256": "5c0ed35f5465ace6eb136804a753017e4a43266c5b1e596c0f94c00a2fa15f93",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/e93a90b89ed52115.jpg"
+      ],
+      "sourceSha256": "7dc3948d19aa06ed5e9d621d6a5bf5ca39ed19f834b283519cc8ff205e319fbe"
+    },
+    {
+      "url": "https://uap-archives.org/de/records/fbi-photo-b004/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/de/records/fbi-photo-b004/",
+      "htmlLanguage": "de",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "FBI-Foto B004 | PDF UFO/UAP-Unterlage der US-Regierung · Öffentliches UAP-Archiv",
+      "metaDescription": "Öffentliche UFO/UAP-Unterlage der US-Regierung: FBI-Foto B004. Typ: .PDF. Behörde: FBI. Datum: Ende 2025. Ort: Westen der Vereinigten Staaten. Mit offizieller Quelle, Medienansicht und verwandten Einträgen.",
+      "officialDescriptionCharacters": 1605,
+      "officialDescriptionSha256": "c113dfff8a45e1868210d855a926d56f74ea5261e1e68b228d7bbc64a6aca5ee",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/bfafb628b9952d9a.jpg"
+      ],
+      "sourceSha256": "f2b662c5487d5a8447d53dda51b24525078a6bdd973e0651b2d38c30d43e0ab7"
+    },
+    {
+      "url": "https://uap-archives.org/pt/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/pt/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "htmlLanguage": "pt",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "CIA-UAP-004, CASE 17708 (CLOSED) and DR. Leon Davidson | Registro PDF UFO/UAP do governo dos EUA · Arquivo Público UAP",
+      "metaDescription": "Registro público UFO/UAP do governo dos EUA: CIA-UAP-004, CASE 17708 (CLOSED) and DR. Leon Davidson. Tipo: .PDF. Agência: CIA. Data: 1958. Local: N/A. Inclui fonte oficial, mídia e registros relacionados.",
+      "officialDescriptionCharacters": 189,
+      "officialDescriptionSha256": "a345c6ab2f22ade32b4e1131beecb8d134852961a19d768fb059efe87e23d566",
+      "mediaSources": [
+        "/assets/mirror/release-03/previews/b97605e50e22cf46.jpg"
+      ],
+      "sourceSha256": "294d72470db5a815880874446905086163608c674440b04590e2b2f57e5c707a"
+    },
+    {
+      "url": "https://uap-archives.org/ar/records/fbi-photo-b003/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ar/records/fbi-photo-b003/",
+      "htmlLanguage": "ar",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "مكتب التحقيقات الفدرالي الصورة B003 | سجل PDF UFO/UAP للحكومة الأمريكية · أرشيف UAP العام",
+      "metaDescription": "سجل UFO/UAP عام من الحكومة الأمريكية: مكتب التحقيقات الفدرالي الصورة B003. النوع: .PDF. الجهة: FBI. التاريخ: أواخر ٢٠٢٥. الموقع: غرب الولايات المتحدة. يتضمن المصدر الرسمي والوسائط والسجلات المرتبطة.",
+      "officialDescriptionCharacters": 1076,
+      "officialDescriptionSha256": "ef9b9475b127d91e1b7f06d5a90eb27b5a1bfa05a5f6f5344a3de2077c942374",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/9fac0e784bbd0669.jpg"
+      ],
+      "sourceSha256": "0dc1bf593a3fc11cbb74a4db0bde5dd6b6846a3fc4193e7ebfe019206d715641"
+    },
+    {
+      "url": "https://uap-archives.org/fr/records/dow-uap-pr083-7-october-2020-callsign-observes-uap/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/fr/records/dow-uap-pr083-7-october-2020-callsign-observes-uap/",
+      "htmlLanguage": "fr",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-PR083, \"7 octobre 2020 [CALLSIGN] observe l'UAP\" | Archive VID UFO/UAP du gouvernement des États-Unis · Archive publique UAP",
+      "metaDescription": "Archive publique UFO/UAP du gouvernement des États-Unis : DOW-UAP-PR083, \"7 octobre 2020 [CALLSIGN] observe l'UAP\". Type : .VID. Agence : Département de la Guerre. Date : 7 octobre 2020. Lieu : CENTCOM. Source officielle, média et archives liées.",
+      "officialDescriptionCharacters": 2420,
+      "officialDescriptionSha256": "84262e497985514204cf574faeb8880e9ad29be3d2723def0f726d8153e81ad5",
+      "mediaSources": [
+        "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111720883/DOD_111720883.mp4"
+      ],
+      "sourceSha256": "2a617d443d664043a0d6ff6e5e50d7b40c0a19f5d05b70b75c0a72b786e513b2"
+    },
+    {
+      "url": "https://uap-archives.org/zh-Hant/records/dow-uap-d064-mission-report-iran-november-2020/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/zh-Hant/records/dow-uap-d064-mission-report-iran-november-2020/",
+      "htmlLanguage": "zh-TW",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-D064，任務報告，伊朗，2020年11月 | 美國政府 PDF UAP/UFO 檔案 · UAP 公開檔案",
+      "metaDescription": "美國政府 UFO/UAP 公開檔案：DOW-UAP-D064，任務報告，伊朗，2020年11月。類型：.PDF。發布機構：戰爭部。事件日期：2020年11月2日。事件地點：伊朗。頁面保留官方來源連結、媒體預覽和相關檔案。",
+      "officialDescriptionCharacters": 399,
+      "officialDescriptionSha256": "4c7aa60e1ad8e90eba391d3cf492485ba9a757219d78bd5aa2f919ab207115b9",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/e80bc8202c604de0.jpg"
+      ],
+      "sourceSha256": "847a694f826590ecad75e9a4bce817969dae45fd2849b5d5974579fb416eda63"
+    },
+    {
+      "url": "https://uap-archives.org/zh-Hans/records/dow-uap-pr034-unresolved-uap-report-greece-october-2023/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/zh-Hans/records/dow-uap-pr034-unresolved-uap-report-greece-october-2023/",
+      "htmlLanguage": "zh-CN",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-PR034，未结案UAP报告，希腊，2023年10月 | 美国政府 VID UAP/UFO 档案 · UAP 公开档案",
+      "metaDescription": "美国政府 UFO/UAP 公开档案：DOW-UAP-PR034，未结案UAP报告，希腊，2023年10月。类型：.VID。发布机构：战争部。拍摄日期：2023年10月1日。事件地点：希腊。页面保留官方来源链接、媒体预览和相关档案。",
+      "officialDescriptionCharacters": 563,
+      "officialDescriptionSha256": "571a92e27cd5d38d0cb45aff525d86933a5dab622e6bc708c5e15069c0a15df3",
+      "mediaSources": [
+        "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111689011/DOD_111689011.mp4"
+      ],
+      "sourceSha256": "2663047719147798a6c55adb6e7a213480ffaf213020f2e62929ce24ce23a581"
+    },
+    {
+      "url": "https://uap-archives.org/ja/records/fbi-photo-a001/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ja/records/fbi-photo-a001/",
+      "htmlLanguage": "ja",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "FBI 写真 A001 | 米国政府 IMG UFO/UAP記録 · UAP公開アーカイブ",
+      "metaDescription": "米国政府UFO/UAP公開アーカイブ記録：FBI 写真 A001。種類：.IMG。公開機関：FBI。事件日：2025年末。場所：N/A。公式ソース、メディア、関連記録を掲載。",
+      "officialDescriptionCharacters": 528,
+      "officialDescriptionSha256": "f79b27e129d090128bfa3e41b77a0dcab5c431ffa892233076d5d6b92f8cd161",
+      "mediaSources": [
+        "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111689168/DOD_111689168.mp4"
+      ],
+      "sourceSha256": "6be65c9a35d8e2f3726bd4ab9bd234dc006dc5e654767f78e647d1608cb2282c"
+    },
+    {
+      "url": "https://uap-archives.org/en/records/nasa-uap-d012-mercury-atlas-8-audio-excerpt-october-3-1962/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/en/records/nasa-uap-d012-mercury-atlas-8-audio-excerpt-october-3-1962/",
+      "htmlLanguage": "en",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "NASA-UAP-D012, Mercury Atlas 8 Audio Excerpt, October 3, 1962 | U.S. Government AUD UFO/UAP Record · UAP Public Archive",
+      "metaDescription": "U.S. government UFO/UAP public archive record: NASA-UAP-D012, Mercury Atlas 8 Audio Excerpt, October 3, 1962. Type: .AUD. Agency: NASA. Date taken: October 3, 1962. Location: Low Earth Orbit. Includes official source link, media preview, and related records.",
+      "officialDescriptionCharacters": 465,
+      "officialDescriptionSha256": "cb214af484acb903c533befe9cc12caaa90e0559b49ed877c2573a975393445f",
+      "mediaSources": [
+        "https://d34w7g4gy10iej.cloudfront.net/video/2605/DOD_111721747/DOD_111721747.mp4"
+      ],
+      "sourceSha256": "9b3d454d06da0e4849af3ab319358fc4785bc5c53a5a55608fe67f5c0b12c5f1"
+    },
+    {
+      "url": "https://uap-archives.org/ja/records/38-143685-box-incident-summaries-101-172/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ja/records/38-143685-box-incident-summaries-101-172/",
+      "htmlLanguage": "ja",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "38_143685_box_事件の概要_101-172 | 米国政府 PDF UFO/UAP記録 · UAP公開アーカイブ",
+      "metaDescription": "米国政府UFO/UAP公開アーカイブ記録：38_143685_box_事件の概要_101-172。種類：.PDF。公開機関：戦争省。事件日：N/A。場所：N/A。公式ソース、メディア、関連記録を掲載。",
+      "officialDescriptionCharacters": 90,
+      "officialDescriptionSha256": "1098b33b7bbc918eea5be556700139eebde0a0b666ef0388092b31c7501f8a53",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/638b6694c6bbbafa.jpg"
+      ],
+      "sourceSha256": "f8c312bd56eb36a928280bd5acbf25e5dd7c740e938a5e22e76b10c30533cabe"
+    },
+    {
+      "url": "https://uap-archives.org/ja/records/dow-uap-d048-department-of-the-air-force-report-1996/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ja/records/dow-uap-d048-department-of-the-air-force-report-1996/",
+      "htmlLanguage": "ja",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-D048、空軍省報告書、1996 年 | 米国政府 PDF UFO/UAP記録 · UAP公開アーカイブ",
+      "metaDescription": "米国政府UFO/UAP公開アーカイブ記録：DOW-UAP-D048、空軍省報告書、1996 年。種類：.PDF。公開機関：戦争省。事件日：1996年9月10日。場所：N/A。公式ソース、メディア、関連記録を掲載。",
+      "officialDescriptionCharacters": 105,
+      "officialDescriptionSha256": "a6bdb265c0f77305d481bd816637a3312a4b5e63637e6044c8b097606277f059",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/4a0f35eaa65e9971.jpg"
+      ],
+      "sourceSha256": "61e3ab419c2e6a7397616b0afb940943448cfcc69f8522e446ce3c5011f35a4c"
+    },
+    {
+      "url": "https://uap-archives.org/en/records/341-110448-records-relating-to-the-collection-and-dissemination-of-intelligence-1948-1955-ts-cont-no-2-2-5300-2-5399/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/en/records/341-110448-records-relating-to-the-collection-and-dissemination-of-intelligence-1948-1955-ts-cont-no-2-2-5300-2-5399/",
+      "htmlLanguage": "en",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "341_110448_Records_Relating_to_the_Collection_and_Dissemination_of_Intelligence_1948-1955-TS_CONT_No.2_2-5300-2-5399 | U.S. Government PDF UFO/UAP Record · UAP Public Archive",
+      "metaDescription": "U.S. government UFO/UAP public archive record: 341_110448_Records_Relating_to_the_Collection_and_Dissemination_of_Intelligence_1948-1955-TS_CONT_No.2_2-5300-2-5399. Type: .PDF. Agency: Department of War. Incident Date: November 8, 1948. Location: Netherlands. Includes official source link, media preview, and related records.",
+      "officialDescriptionCharacters": 111,
+      "officialDescriptionSha256": "516adac2a25eb7fcc035e0823f404bc54ec73d2c8436a0b4ce59484c07121d97",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/a09c907e6050f10a.jpg"
+      ],
+      "sourceSha256": "4678b00092b5e20ad2a3c15c6f6f3aaeb0e2eb3bd06e325fdf50ff6d1911000b"
+    },
+    {
+      "url": "https://uap-archives.org/ar/records/nasa-uap-d022-gemini-9-debriefing-1966/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ar/records/nasa-uap-d022-gemini-9-debriefing-1966/",
+      "htmlLanguage": "ar",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "NASA-UAP-D106، نص مهمة ناسا | سجل PDF UFO/UAP للحكومة الأمريكية · أرشيف UAP العام",
+      "metaDescription": "سجل UFO/UAP عام من الحكومة الأمريكية: NASA-UAP-D106، نص مهمة ناسا. النوع: .PDF. الجهة: NASA. التاريخ: ٣ يونيو ١٩٦٦ – ٦ يونيو ١٩٦٦. الموقع: المدار الأرضي المنخفض. يتضمن المصدر الرسمي والوسائط والسجلات المرتبطة.",
+      "officialDescriptionCharacters": 113,
+      "officialDescriptionSha256": "eafe59f5cffbf4b1a3477a30ced754768aecb420ba9cbb40ef02cce1fb24093e",
+      "mediaSources": [
+        "/assets/mirror/release-03/previews/c032eb224fdbed2a.jpg"
+      ],
+      "sourceSha256": "1b02694246600264ecd6463557f4ea3bdf5c2245efda280fdf792639138b0a2f"
+    },
+    {
+      "url": "https://uap-archives.org/ja/records/cia-uap-015-project-blue-book-special-report-no-14-analysis-of-reports-of-unidentified-aerial-objects/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ja/records/cia-uap-015-project-blue-book-special-report-no-14-analysis-of-reports-of-unidentified-aerial-objects/",
+      "htmlLanguage": "ja",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "CIA-UAP-015、プロジェクト ブルーブック特別レポート No. 14 (未確認飛行物体に関するレポートの分析) | 米国政府 PDF UFO/UAP記録 · UAP公開アーカイブ",
+      "metaDescription": "米国政府UFO/UAP公開アーカイブ記録：CIA-UAP-015、プロジェクト ブルーブック特別レポート No. 14 (未確認飛行物体に関するレポートの分析)。種類：.PDF。公開機関：CIA。事件日：N/A。場所：N/A。公式ソース、メディア、関連記録を掲載。",
+      "officialDescriptionCharacters": 114,
+      "officialDescriptionSha256": "6853a20ff59823799714926ba6e038410389bf11445128f1c9334cdf26b1be4d",
+      "mediaSources": [
+        "/assets/mirror/release-03/previews/7dc80ec78584938e.jpg"
+      ],
+      "sourceSha256": "4eb5936db771844a994e4397130cac9dfe464cd352ee8411544c3c1b43a045eb"
+    },
+    {
+      "url": "https://uap-archives.org/ja/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ja/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "htmlLanguage": "ja",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "CIA-UAP-004、ケース 17708 (終了) および DR.レオン・デヴィッドソン | 米国政府 PDF UFO/UAP記録 · UAP公開アーカイブ",
+      "metaDescription": "米国政府UFO/UAP公開アーカイブ記録：CIA-UAP-004、ケース 17708 (終了) および DR.レオン・デヴィッドソン。種類：.PDF。公開機関：CIA。事件日：1958年。場所：N/A。公式ソース、メディア、関連記録を掲載。",
+      "officialDescriptionCharacters": 115,
+      "officialDescriptionSha256": "7b8f99dde5f0c5d86c5853f290c8dfcf7db844870aec84dd876908d8fdb10b33",
+      "mediaSources": [
+        "/assets/mirror/release-03/previews/b97605e50e22cf46.jpg"
+      ],
+      "sourceSha256": "56bfbdaa27a9ce900b534d1329765afb6f7bdc4a7685af41b00c9b25fccd42c7"
+    },
+    {
+      "url": "https://uap-archives.org/en/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/en/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/",
+      "htmlLanguage": "en",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-D049, Launch Summary, Vandenberg AFB, 2000 | U.S. Government PDF UFO/UAP Record · UAP Public Archive",
+      "metaDescription": "U.S. government UFO/UAP public archive record: DOW-UAP-D049, Launch Summary, Vandenberg AFB, 2000. Type: .PDF. Agency: Department of War. Incident Date: February 3, 2000. Location: N/A. Includes official source link, media preview, and related records.",
+      "officialDescriptionCharacters": 118,
+      "officialDescriptionSha256": "c64b9ef38aa468261d962b1ac6fca6e81bbc3b400725611ef1453a522c4a2b5f",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/014aaef881211865.jpg"
+      ],
+      "sourceSha256": "27998128c4ade2a50dbb5454a7248208b2c6da3aadc7e6b3979df2f3106f135d"
+    },
+    {
+      "url": "https://uap-archives.org/ja/records/nasa-uap-d016-preliminary-gemini-4-crew-debriefing-part-i-1965/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/ja/records/nasa-uap-d016-preliminary-gemini-4-crew-debriefing-part-i-1965/",
+      "htmlLanguage": "ja",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "NASA-UAP-D016、ジェミニ 4 乗組員の予備報告会、パート I、1965 年 | 米国政府 PDF UFO/UAP記録 · UAP公開アーカイブ",
+      "metaDescription": "米国政府UFO/UAP公開アーカイブ記録：NASA-UAP-D016、ジェミニ 4 乗組員の予備報告会、パート I、1965 年。種類：.PDF。公開機関：NASA。事件日：1965年6月9日。場所：北大西洋。公式ソース、メディア、関連記録を掲載。",
+      "officialDescriptionCharacters": 121,
+      "officialDescriptionSha256": "ab3f899558225e5623adaef1dc81d7afa2d6dbd88a0ebeda0228b3a2d3565c28",
+      "mediaSources": [
+        "/assets/mirror/release-03/previews/586657ae3836727d.jpg"
+      ],
+      "sourceSha256": "2a0efdb73241b0452e65181735d17d60fbad9a73149989919fee12d61a83ad93"
+    },
+    {
+      "url": "https://uap-archives.org/es/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/",
+      "httpStatus": 200,
+      "canonical": "https://uap-archives.org/es/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/",
+      "htmlLanguage": "es",
+      "alternateCount": 14,
+      "inSitemap": true,
+      "indexingAllowed": true,
+      "title": "DOW-UAP-D049, Resumen de lanzamiento, Vandenberg AFB, 2000 | Registro PDF UFO/UAP del Gobierno de EE. UU. · Archivo público UAP",
+      "metaDescription": "Registro público UFO/UAP del Gobierno de EE. UU.: DOW-UAP-D049, Resumen de lanzamiento, Vandenberg AFB, 2000. Tipo: .PDF. Agencia: Departamento de Guerra. Fecha: 3 de febrero de 2000. Lugar: N/A. Incluye fuente oficial, vista multimedia y registros relacionados.",
+      "officialDescriptionCharacters": 127,
+      "officialDescriptionSha256": "427e3219ab231b2945fe0a555cb375237ab477b89011c2d2e88255854def73f4",
+      "mediaSources": [
+        "/assets/mirror/release-01/previews/014aaef881211865.jpg"
+      ],
+      "sourceSha256": "0413c21a9fecab8d39da6305ac418eb6ea79b02cb1478148d4d516412192a01c"
+    }
+  ],
+  "interpretation": "These checks establish technical eligibility, not the reason for exclusion or a guarantee of indexing."
+}

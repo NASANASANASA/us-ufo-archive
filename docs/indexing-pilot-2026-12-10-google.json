@@ -1,0 +1,56 @@
+{
+  "inspectedOn": "2026-12-10",
+  "reportUpdated": "2026-12-07",
+  "pageReport": {
+    "indexed": 956,
+    "excluded": 6362,
+    "crawledNotIndexed": 384,
+    "discoveredNotIndexed": 5620,
+    "historicalNotFound": 353,
+    "redirects": 4,
+    "alternateCanonical": 1
+  },
+  "notes": "URL Inspection observations are separate from the public HTTP/source audit. A missing canonical value in an old crawl is not evidence of a current missing canonical. Cached crawled HTML was unavailable for these unindexed examples.",
+  "records": [
+    {
+      "url": "https://uap-archives.org/ja/records/dow-uap-d075-mission-report-gulf-of-aden-july-2024/",
+      "status": "Crawled - currently not indexed",
+      "lastCrawl": "2026-11-23 22:31:20",
+      "crawlAllowed": true,
+      "fetchSucceeded": true,
+      "indexingAllowed": true,
+      "userCanonical": "inspected URL",
+      "googleCanonical": "inspected URL"
+    },
+    {
+      "url": "https://uap-archives.org/en/records/nasa-uap-d003-gemini-7-transcript-1965/",
+      "status": "Crawled - currently not indexed",
+      "lastCrawl": "2026-11-15 21:40:45",
+      "crawlAllowed": true,
+      "fetchSucceeded": true,
+      "indexingAllowed": null,
+      "userCanonical": null,
+      "googleCanonical": null
+    },
+    {
+      "url": "https://uap-archives.org/pt/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "status": "Crawled - currently not indexed",
+      "lastCrawl": "2026-07-28 16:30:11",
+      "crawlAllowed": true,
+      "fetchSucceeded": true,
+      "indexingAllowed": true,
+      "userCanonical": "inspected URL",
+      "googleCanonical": "inspected URL"
+    },
+    {
+      "url": "https://uap-archives.org/es/records/dow-uap-pr080-20-october-2020-callsign-callsign-observes-uap/",
+      "status": "Crawled - currently not indexed",
+      "lastCrawl": "2026-11-17 21:41:28",
+      "crawlAllowed": true,
+      "fetchSucceeded": true,
+      "indexingAllowed": true,
+      "userCanonical": "inspected URL",
+      "googleCanonical": "inspected URL"
+    }
+  ]
+}
