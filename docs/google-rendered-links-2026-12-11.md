@@ -24,4 +24,12 @@ To address the observed rendering gap, all 13 homepages now pre-render the exist
 
 All existing HTML structure/content outside those slots remains identical after stripping asset cache-version query strings. Record descriptions, media, translations and all 6,773 record modification dates remain unchanged. Only the 13 homepages receive genuine modification-date updates. The existing carousel was visually inspected in Chrome, including switching to Release 07's original D174 selection. Network/loading, old-route, video/schema, language, service and earlier indexing-pilot checks also passed.
 
-Further Google live-test observations and post-publication verification will be recorded below; accepted live tests or valid links do not establish any increase in indexing.
+## Published result
+
+Published final implementation `f9476364206e5c54932fb6e96ffb2c2985ab839a`; GitHub Pages reported `built`. All 76 public deployment checks matched the local files, including all 13 language homepages with 40 unique initial carousel record destinations, critical scripts, existing directories and representative details. Results are preserved in `carousel-links-live-2026-12-11.json`.
+
+The repeated Chinese homepage live test at 21:12 returned HTTP 200 and indexable. Its tested HTML now contains the pre-rendered D165 summary and navigation-marker links. The first D165/D172 destinations and final marker 39 (NASA-UAP-D003) were visually verified in Google's HTML viewer. The accessibility tree omitted the very long marker line, so screenshots were used to inspect it rather than treating missing AX text as missing HTML.
+
+The test still showed 11 failed resources of 45: six third-party advertising requests and five origin scripts (`archive-filters`, `official-download`, `official-video-downloads`, `record-format`, `site`). No JavaScript console messages were shown. Public deployment checks and separate header checks returned normal resources; the root cause of Google's unspecified resource errors remains unproven. The pre-rendered record links therefore remove this dependency for discovery, while the interactive controls still initialize normally in Chrome.
+
+The updated Chinese homepage's recrawl request was accepted into the priority crawl queue. Structured observations, including the exact resource limitations, are in `google-live-rendering-2026-12-11.json`. No indexing increase has been measured or guaranteed.

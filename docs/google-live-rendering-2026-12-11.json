@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-11",
+  "source": "Search Console live URL test and tested-page HTML viewer, manually inspected in Chrome",
+  "tests": [
+    {
+      "url": "https://uap-archives.org/ja/records/dow-uap-d075-mission-report-gulf-of-aden-july-2024/",
+      "testTimeShown": "2026/12/11 20:44",
+      "httpStatus": 200,
+      "eligibleForIndexing": true,
+      "htmlObserved": [
+        "Japanese language and title",
+        "self canonical",
+        "language alternates",
+        "Japanese description, redaction notice and metadata"
+      ],
+      "resourcesTotal": 33,
+      "resourcesFailed": 7,
+      "failureBreakdown": {
+        "thirdPartyAdvertising": 6,
+        "originScript": 1
+      },
+      "originScriptFailure": "assets/record-format.js?v=20261210-content1: unspecified resource error",
+      "followup": "The public script URL returned HTTP 200 and application/javascript; the cause of Google's single failure is not established.",
+      "consoleMessagesShown": false
+    },
+    {
+      "url": "https://uap-archives.org/en/records/nasa-uap-d003-gemini-7-transcript-1965/",
+      "testTimeShown": "2026/12/11 21:01",
+      "httpStatus": 200,
+      "eligibleForIndexing": true,
+      "htmlObserved": [
+        "English language and title",
+        "self canonical",
+        "language alternates",
+        "Gemini 7 description and historical date/location metadata"
+      ],
+      "resourcesTotal": 32,
+      "resourcesFailed": 4,
+      "failureBreakdown": {
+        "thirdPartyAdvertising": 4,
+        "originScript": 0
+      },
+      "consoleMessagesShown": false
+    },
+    {
+      "url": "https://uap-archives.org/zh-Hans/",
+      "testTimeShown": "2026/12/11 21:02",
+      "httpStatus": 200,
+      "eligibleForIndexing": true,
+      "htmlObserved": [
+        "Existing carousel loading placeholder",
+        "Empty showcase-tabs, showcase-track and showcase-dots containers"
+      ],
+      "resourcesTotal": 17,
+      "resourcesFailed": 4,
+      "originScriptFailures": [
+        "assets/archive-filters.js?v=20261211-links1",
+        "assets/db-data.js?v=20261211-links1",
+        "assets/site-services.js?v=20261120-preview1",
+        "assets/site.js?v=20261211-links1"
+      ],
+      "failureReasonShown": "Unspecified resource error",
+      "consoleMessagesShown": false,
+      "response": "Pre-render the same existing carousel slots in initial HTML, preserving the original layout, images, selections and interaction."
+    },
+    {
+      "url": "https://uap-archives.org/zh-Hans/",
+      "testTimeShown": "2026/12/11 21:12",
+      "phase": "After pre-render fix, commit f9476364206e5c54932fb6e96ffb2c2985ab839a",
+      "httpStatus": 200,
+      "eligibleForIndexing": true,
+      "htmlObserved": [
+        "Pre-rendered D165 summary link in existing carousel",
+        "Navigation-marker record links beginning with D165 and D172",
+        "Final navigation markers 38 (Western U.S. event) and 39 (NASA-UAP-D003), with real detail hrefs"
+      ],
+      "deployedInitialHtmlRecordCount": 40,
+      "deployedInitialHtmlLanguagesVerified": 13,
+      "observationMethod": "Google tested-page HTML search and screenshot; the accessibility tree omitted the long marker line, so the first and final links were checked visually.",
+      "resourcesTotal": 45,
+      "resourcesFailed": 11,
+      "failureBreakdown": {
+        "thirdPartyAdvertising": 6,
+        "originScript": 5
+      },
+      "originScriptFailures": [
+        "assets/archive-filters.js?v=20261211-links2",
+        "assets/official-download.js?v=20261211-links2",
+        "assets/official-video-downloads.js?v=20261211-links2",
+        "assets/record-format.js?v=20261211-links2",
+        "assets/site.js?v=20261211-links2"
+      ],
+      "consoleMessagesShown": false,
+      "interpretation": "The carousel record links are present even though the test still reports script fetch failures. Their underlying cause is not established."
+    }
+  ],
+  "interpretation": "These tests establish the inspected live responses and an observed homepage rendering gap. They do not establish the cause of all unindexed URLs, persistent origin failure, or an indexing gain.",
+  "homepageRecrawlRequest": {
+    "date": "2026-12-11",
+    "url": "https://uap-archives.org/zh-Hans/",
+    "result": "Indexing requested; URL added to priority crawl queue"
+  },
+  "additionalPublicHeaderChecks": [
+    {
+      "url": "https://uap-archives.org/assets/official-download.js?v=20261211-links2",
+      "httpStatus": 200,
+      "contentType": "application/javascript; charset=utf-8"
+    },
+    {
+      "url": "https://uap-archives.org/assets/official-video-downloads.js?v=20261211-links2",
+      "httpStatus": 200,
+      "contentType": "application/javascript; charset=utf-8"
+    }
+  ]
+}
