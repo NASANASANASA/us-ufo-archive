@@ -2389,8 +2389,15 @@ function build() {
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${Object.entries(sitemapState).map(([u, entry]) => `  <url><loc>${siteUrl}${u}</loc><lastmod>${entry.lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`;
   writeFile(stateFile, JSON.stringify(sitemapState, null, 2) + '\n');
   writeFile('sitemap.xml', sitemap);
+  // Retain the published sitemap and add language partitions for crawl diagnosis.
+  const partitions = generatedDirs.map(lang => ({file:`sitemap-${lang}.xml`, paths:Object.keys(sitemapState).filter(u => u.startsWith(`/${lang}/records/`))}));
+  partitions.push({file:'sitemap-pages.xml',paths:Object.keys(sitemapState).filter(u => !/^\/[^/]+\/records\//.test(u))});
+  for (const part of partitions) {
+    writeFile(part.file, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${part.paths.map(u => `  <url><loc>${siteUrl}${u}</loc><lastmod>${sitemapState[u].lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+  }
+  writeFile('sitemap-index.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...partitions.map(p => p.file),'video-sitemap.xml'].map(file => `  <sitemap><loc>${siteUrl}/${file}</loc></sitemap>`).join('\n')}\n</sitemapindex>\n`);
   writeFile('video-sitemap.xml', buildVideoSitemap(docs));
-  writeFile('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\nSitemap: ${siteUrl}/video-sitemap.xml\n`);
+  writeFile('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\nSitemap: ${siteUrl}/sitemap-index.xml\nSitemap: ${siteUrl}/video-sitemap.xml\n`);
   console.log(`Generated ${docs.length} records across ${generatedDirs.length} languages.`);
 }
 

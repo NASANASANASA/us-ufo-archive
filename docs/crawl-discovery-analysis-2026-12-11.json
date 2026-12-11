@@ -1,0 +1,66 @@
+{
+  "reportUpdated": "2026-12-07",
+  "reportedTotal": 5620,
+  "exportedExamples": 1000,
+  "isCompleteCensus": false,
+  "languages": {
+    "ar": 85,
+    "de": 79,
+    "en": 57,
+    "es": 48,
+    "fr": 90,
+    "ja": 51,
+    "ko": 94,
+    "nl": 101,
+    "pl": 90,
+    "pt": 91,
+    "ru": 86,
+    "zh-Hans": 69,
+    "zh-Hant": 59
+  },
+  "pageTypes": {
+    "records": 997,
+    "contact": 1,
+    "disclaimer": 1,
+    "archive-text": 1
+  },
+  "recordTypes": {
+    "PDF": 666,
+    "VID": 257,
+    "AUD": 22,
+    "IMG": 52
+  },
+  "releases": {
+    "01": 263,
+    "02": 95,
+    "03": 107,
+    "04": 84,
+    "05": 102,
+    "06": 195,
+    "07": 52,
+    "08": 99
+  },
+  "localTechnicalChecksPassed": 1000,
+  "crawlStatsObserved": {
+    "observedDate": "2026-12-11",
+    "period": "last 90 days",
+    "allCrawlerRequests": 6586,
+    "mainHostRequests": 6564,
+    "meanResponseMilliseconds": 80,
+    "hostStatus": "No problems",
+    "responsePercentages": {
+      "200": 85,
+      "304": 8,
+      "404": 5,
+      "301": 2,
+      "5xx": "less than 1%"
+    },
+    "purposePercentages": {
+      "refresh": 99,
+      "discovery": "less than 1%"
+    },
+    "caveat": "Aggregate includes AdsBot (31%), resource loads and search crawlers. It is not a search-Googlebot-only crawl rate and does not establish the reason for indexing exclusion."
+  },
+  "layoutChanges": "None: all existing HTML, CSS and JavaScript remain byte-identical to the deployed version.",
+  "technicalInterpretation": "All 1,000 exported examples have valid local canonical and language links, canonical sitemap coverage and indexable robots metadata; this is a sample audit, not a diagnosis of why Google has not crawled all 5,620 URLs."
+}

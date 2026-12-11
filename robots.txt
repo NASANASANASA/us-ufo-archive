@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://uap-archives.org/sitemap.xml
+Sitemap: https://uap-archives.org/sitemap-index.xml
 Sitemap: https://uap-archives.org/video-sitemap.xml
