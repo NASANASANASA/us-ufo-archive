@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-11",
+  "commit": "600c9f3ce975d73315dff3aab5496eaa8f0e3e4d",
+  "resources": [
+    {
+      "path": "/sitemap-index.xml",
+      "httpStatus": 200,
+      "sha256": "1270cc8d09979d118226de8c28e0e73f37d1dc264d26b846b8c9850bd6288e5d",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-pages.xml",
+      "httpStatus": 200,
+      "sha256": "189cbb178f71dc8121df85d277afb13a066e870d077dd9d607b2384bedb708eb",
+      "matchesLocal": true
+    },
+    {
+      "path": "/robots.txt",
+      "httpStatus": 200,
+      "sha256": "49c71e30f346d0ec2a78b2da1c2d2d6fe8c4ac8974fe767421d6d0cb1b740147",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "httpStatus": 200,
+      "sha256": "6c7da230066f6af971f2cc308e8074e7a6d33d0c5eb71fb41a66b586fad8555b",
+      "matchesLocal": true
+    },
+    {
+      "path": "/video-sitemap.xml",
+      "httpStatus": 200,
+      "sha256": "37b0e341890db7ffc66434ff2d8d82dec28095ebc1369c5d474d63dcaf00f647",
+      "matchesLocal": true
+    },
+    {
+      "path": "/assets/style.css",
+      "httpStatus": 200,
+      "sha256": "35967627503d196f2d2f086d0423f8fb65a5833aa8b38950dd2e153b7a86b1e0",
+      "matchesLocal": true
+    },
+    {
+      "path": "/assets/site.js",
+      "httpStatus": 200,
+      "sha256": "325f2888b8d67c45174519438836453e1586d68092836c5fe939a40cca405d70",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-en.xml",
+      "httpStatus": 200,
+      "sha256": "bbcd240b7868ac1002b6ec5bd84657e0314e5219ba9488ecb5987f2d2efbc99c",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/",
+      "httpStatus": 200,
+      "sha256": "e3d68eedd4d85e702c30df9b27bbf05885b46d73f98b71b141c68f60213d8eaf",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/archive-text/",
+      "httpStatus": 200,
+      "sha256": "e9424d730bcf269484163ccc7f89c87f949f6a630598fb3ed6e267fafcf7d478",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/records/18-6369445-general-1948-vol-1/",
+      "httpStatus": 200,
+      "sha256": "991d4195e753c56221994c3a43d12e8779c110122bb86982dc6628f55a6b80ad",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/records/lle-uap-pr003-unresolved-uap-report-colorado-october-2023/",
+      "httpStatus": 200,
+      "sha256": "1500a3a83af381907133b650bbee56e2ad09ef4a02f6b5c1748dca438358e5e5",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-es.xml",
+      "httpStatus": 200,
+      "sha256": "ab705a69906185401cd23adead193a8d8187151c95949498d62f3753d1fdc084",
+      "matchesLocal": true
+    },
+    {
+      "path": "/es/",
+      "httpStatus": 200,
+      "sha256": "aafdb1b227aae5a775e83a6049de2bdd5357ca107fd1037b55429183e3eabe7d",
+      "matchesLocal": true
+    },
+    {
+      "path": "/es/archive-text/",
+      "httpStatus": 200,
+      "sha256": "2161326a5973ae155d5a42d8d9d419f1b725c216b20a7682fad470bf75cbefce",
+      "matchesLocal": true
+    },
+    {
+      "path": "/es/records/65-hs1-834228961-62-hq-83894-section-010/",
+      "httpStatus": 200,
+      "sha256": "17ad5ff5a04b5bdc3d27992eaa6d87eec61b49d6b6a447ac161b927a1c221f51",
+      "matchesLocal": true
+    },
+    {
+      "path": "/es/records/state-department-uap-cable-002-kazakhstan-january-31-1994/",
+      "httpStatus": 200,
+      "sha256": "fe3800f7dc06b0c7dd2dfcad76097f78bc2099ab52af5e2263e57a26bb3d4591",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-pt.xml",
+      "httpStatus": 200,
+      "sha256": "6eb7df399b8e7193ac5c4032daa2bdc5657967b6fe3eef95ed3e092b380046e6",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pt/",
+      "httpStatus": 200,
+      "sha256": "6aa0bcef006ebd73a9195ba7a643e6593b8343636d12064c5a9a198821d881f6",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pt/archive-text/",
+      "httpStatus": 200,
+      "sha256": "83ae7b25d717ddd84ba2d1a4f2a8cdd9e38be3dd13f553534ce708e5eddc436c",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pt/records/18-6369445-general-1948-vol-1/",
+      "httpStatus": 200,
+      "sha256": "f19df7f6db3f9318049d2bb44d683a01c543b7d2d7dd58d3e412b7e0061e3ebf",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pt/records/usg-uap-d001-congressional-white-house-ufo-related-constituent-correspondence-1998/",
+      "httpStatus": 200,
+      "sha256": "829e29dda4fd7382959e8fbb096432d5e680d2fbf569108d20bf11faa6cf7df8",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-fr.xml",
+      "httpStatus": 200,
+      "sha256": "43929acda4604af35685c3d15f512bd555e97fd8ef8a090639cee6f01735d885",
+      "matchesLocal": true
+    },
+    {
+      "path": "/fr/",
+      "httpStatus": 200,
+      "sha256": "739afb1193ab4f18ae283712ea57791bee16542a469b69f891f0cecdd0ce7ebf",
+      "matchesLocal": true
+    },
+    {
+      "path": "/fr/archive-text/",
+      "httpStatus": 200,
+      "sha256": "8e447df8df9bbf3fe815d8ed99b34f96f99ff5acac3d28539482ca1461e41637",
+      "matchesLocal": true
+    },
+    {
+      "path": "/fr/records/331-120752-numeric-files-1944-1945-37153-german-armament-equipment-documents/",
+      "httpStatus": 200,
+      "sha256": "7746b5c3f429f639978c33deba155c9b1d5a28f1bc810f3b751e657bafdcb82f",
+      "matchesLocal": true
+    },
+    {
+      "path": "/fr/records/usg-uap-d002-interagency-correspondence-concerning-space-fragments-1962-1964/",
+      "httpStatus": 200,
+      "sha256": "964c45ab833d76f60a640105fd19ab695e8005c076f2b8689b502217be570a66",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-de.xml",
+      "httpStatus": 200,
+      "sha256": "9f3badec889524c9dc0dbc5935900768d9d0a22d3e31c4973cc232f2b1beb9a6",
+      "matchesLocal": true
+    },
+    {
+      "path": "/de/",
+      "httpStatus": 200,
+      "sha256": "57e22c6c3204d709a9cb670dda758ed4064ca04f133416a62f397936751e6e80",
+      "matchesLocal": true
+    },
+    {
+      "path": "/de/archive-text/",
+      "httpStatus": 200,
+      "sha256": "ae7a6c0d569f1405e3fc3e93a83ab95f640907867d39ffc605304b34f03face0",
+      "matchesLocal": true
+    },
+    {
+      "path": "/de/records/59-64634-711-5612-7-2852/",
+      "httpStatus": 200,
+      "sha256": "b6cb0227a01a55d82132068bf0109f7c3dc58369ee821e89de51813c8bf9487f",
+      "matchesLocal": true
+    },
+    {
+      "path": "/de/records/state-department-uap-cable-001-papua-new-guinea-january-28-1985/",
+      "httpStatus": 200,
+      "sha256": "6b29ed844cebbb68e6d3f105a5cc447da8ada0237f47418d18a1ae0c9ed04bbe",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-ru.xml",
+      "httpStatus": 200,
+      "sha256": "e7b600055cd65ba4a00a4041966e14cb0abeb307f5e257c6c3f3f330daaeb084",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ru/",
+      "httpStatus": 200,
+      "sha256": "cbd9cdc8915a2aa83d630998ad0c588deec2000a4639798ab9fef1012c9aec98",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ru/archive-text/",
+      "httpStatus": 200,
+      "sha256": "ac1c43da1332859ebc339d7de5a574f2b8f9e1a009356c168c16a66175da351a",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ru/records/18-100754-general-1946-7-vol-2/",
+      "httpStatus": 200,
+      "sha256": "e3258c90d933aa400f111e58fc97a4a992440e512adbe456d6d185e1e7aa7a52",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ru/records/usg-uap-d002-interagency-correspondence-concerning-space-fragments-1962-1964/",
+      "httpStatus": 200,
+      "sha256": "38b6f725dff403e438370b7041e1b64e4caa5bae37220555771c3691a81761c0",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-ar.xml",
+      "httpStatus": 200,
+      "sha256": "c8fe00c4c3a806dfaeda3df3871a8fa62417fa6c590ff1ed2cea7cef849b84a9",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ar/",
+      "httpStatus": 200,
+      "sha256": "efd17ab95e7ff8cd748df01bb4bbf5555b21c9106e6f9a80d5c812f745d3f608",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ar/archive-text/",
+      "httpStatus": 200,
+      "sha256": "01fb173a0ccc2691907568e15a0130657d7ff65b29f5b931a7d73f1c125cc4b5",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ar/records/18-100754-general-1946-7-vol-2/",
+      "httpStatus": 200,
+      "sha256": "f53415dbba034de8ed579650cac8dff0f888c8d111fd7812af1f552f066d012b",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ar/records/state-department-uap-cable-003-tbilisi-georgia-october-30-2001/",
+      "httpStatus": 200,
+      "sha256": "b2072b4f7329f90956b36063069f3660bfef86df967a1a1dec688220684a2046",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-nl.xml",
+      "httpStatus": 200,
+      "sha256": "0326a3cbba862db1d40ccf87aca3b5c41d0c1e83a872204ebe5c000259164eef",
+      "matchesLocal": true
+    },
+    {
+      "path": "/nl/",
+      "httpStatus": 200,
+      "sha256": "76dbb480ec0fd0d6e1e7503a097e1197192db976884b5550664650b9a6fed40b",
+      "matchesLocal": true
+    },
+    {
+      "path": "/nl/archive-text/",
+      "httpStatus": 200,
+      "sha256": "a8dd94016c39f25e63bbbae4e1f4109013f56fb77cdb7e4151fc7acc73ce4da8",
+      "matchesLocal": true
+    },
+    {
+      "path": "/nl/records/65-hs1-101634279-100-de-26505/",
+      "httpStatus": 200,
+      "sha256": "1fd2b47493e9c066f0a5659065ff4573a4616a774ce46229f1006a95f7e3f8dc",
+      "matchesLocal": true
+    },
+    {
+      "path": "/nl/records/usg-uap-d001-congressional-white-house-ufo-related-constituent-correspondence-1998/",
+      "httpStatus": 200,
+      "sha256": "0779a8bc5e60d58ae82876311a4968baaa288a3f40a2a7e27c44992c8f208ab8",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-pl.xml",
+      "httpStatus": 200,
+      "sha256": "78761edb2cdeec830599b6f24ad2b2c7e53ca5d4f1cc9b744b099d6d9eed6449",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pl/",
+      "httpStatus": 200,
+      "sha256": "14defd849ceb533acf027608f234983adc48905b502de7532c118e647dede1aa",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pl/archive-text/",
+      "httpStatus": 200,
+      "sha256": "40420b7796ab90c701e0f8c2d4a36c0cdaa2f6f82684c2825994831783757a0b",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pl/records/65-hs1-834228961-62-hq-83894-section-001/",
+      "httpStatus": 200,
+      "sha256": "5fec1ff5ee70c2b9f50cdb4dcc6dfe3f0e6d3c85712c55c98ca9c0794b0470be",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pl/records/state-department-uap-cable-001-papua-new-guinea-january-28-1985/",
+      "httpStatus": 200,
+      "sha256": "3cf609188fc73dd7d3730dfc1e3417dec831abc432a4677391fcc0b52e354fdf",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-ja.xml",
+      "httpStatus": 200,
+      "sha256": "33a214d6dad3f87ec9d6c3810013aefe6ae0b84211571618b1ee6b8596fe2a75",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/",
+      "httpStatus": 200,
+      "sha256": "72b5e8fd4916fb3d00596f0fd028a57e9b458e51539394084904ef9437d62340",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/archive-text/",
+      "httpStatus": 200,
+      "sha256": "b96358570eefdaedcce68e8000a2131621487c7c515bdd16963b512eb278c011",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/342-hs1-416511228-319-1-flying-discs-1949/",
+      "httpStatus": 200,
+      "sha256": "3a1c15dc77fd07eb0d6607489d2ac887a1ec952cb7213b4bb9cc6f4167733d14",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/state-department-uap-cable-005-mexico-september-16-2003/",
+      "httpStatus": 200,
+      "sha256": "e85410141d801ab5535acb7da8cdc0919decfed104120947af507ffad2a1b9fa",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-ko.xml",
+      "httpStatus": 200,
+      "sha256": "7dd80fc3a99c7eac5b90e893b148bd6eb924deb7819c0c8d718903219b50e301",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ko/",
+      "httpStatus": 200,
+      "sha256": "ca4c785429e6832ea155d7bff84734e7c6010883fadd9fab67ccfb58fb0e50d6",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ko/archive-text/",
+      "httpStatus": 200,
+      "sha256": "5254e264f7ed8f72e05c0bf14401de9aa16a01bb00dcaf9434686d9e6b0daba9",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ko/records/341-110677-numerical-file-5-2500/",
+      "httpStatus": 200,
+      "sha256": "859dcb66ea103c974e523dc69894a405d358988e0302bcfa954096a2a0502f34",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ko/records/nasa-uap-d027-apollo-14-debriefing-continued-1971/",
+      "httpStatus": 200,
+      "sha256": "af448ac5eb538f3d5a76f41b7376c72fa7034e635f2734e9782bbdc0c9375dfd",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-zh-Hans.xml",
+      "httpStatus": 200,
+      "sha256": "068931fef58ddc4fa60f586a0f02fdf6b9e9bae7cc2b2d797e2125ee48f4fb84",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hans/",
+      "httpStatus": 200,
+      "sha256": "45ae29d9d601ee762aa0e2d1c9d78afc9ac8ed3b178df60c1de20faec75a5871",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hans/archive-text/",
+      "httpStatus": 200,
+      "sha256": "6e2c3c98f2f5a89f558e45d2b67d51ddad695b4635b44cb856a0531d171c943a",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hans/records/331-120752-numeric-files-1944-1945-37153-german-armament-equipment-documents/",
+      "httpStatus": 200,
+      "sha256": "4227ab2553d7993e9c334cdac18200a8fbc8c564c89b3473a77ed6f80315aaea",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hans/records/state-department-uap-cable-005-mexico-september-16-2003/",
+      "httpStatus": 200,
+      "sha256": "089e3a9a289d27177982303fd011d160501c0866bf89c58fe32db0f5377d21ca",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap-zh-Hant.xml",
+      "httpStatus": 200,
+      "sha256": "a0f8d615b50590ec816ee770bd03ae3fae4b8c6fe683a4a7385f32caaa34cbe6",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hant/",
+      "httpStatus": 200,
+      "sha256": "2494bbebd77ee7524fb7e2e54dbab002d783f466141b4da08ba25fa0c90fa4b3",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hant/archive-text/",
+      "httpStatus": 200,
+      "sha256": "40bf6233db29d95ff9be11ed4294da47279510bddd40d440e02a3cde6e5522e2",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hant/records/331-120752-numeric-files-1944-1945-37153-german-armament-equipment-documents/",
+      "httpStatus": 200,
+      "sha256": "a5b43914e789081c2d9d3c5d1b728c90f9048d7ac32850dcce13880145aecfe8",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hant/records/nasa-uap-d019-gemini-5-technical-debriefing-part-i-1965/",
+      "httpStatus": 200,
+      "sha256": "176df96f34d0114a4547845c8da6d61ab8463bda0b3ed9122e64d314ca0c55fc",
+      "matchesLocal": true
+    }
+  ],
+  "interpretation": "Public deployment and technical eligibility checks, not proof of Google indexing."
+}

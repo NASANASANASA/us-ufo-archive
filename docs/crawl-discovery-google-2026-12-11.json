@@ -1,0 +1,54 @@
+{
+  "observedDate": "2026-12-11",
+  "property": "sc-domain:uap-archives.org",
+  "sitemaps": [
+    {
+      "url": "https://uap-archives.org/sitemap-index.xml",
+      "submittedDate": "2026/12/11",
+      "lastReadDate": "2026/12/11",
+      "status": "Success; sitemap index processed successfully",
+      "detectedPagesShown": 0,
+      "note": "The initial could-not-fetch state changed to successful processing. Child URL counts were not yet aggregated; this is not a crawl or index count."
+    },
+    {
+      "url": "https://uap-archives.org/sitemap-nl.xml",
+      "submittedDate": "2026/12/11",
+      "lastReadDate": "2026/12/11",
+      "status": "Success",
+      "detectedPagesShown": 521
+    },
+    {
+      "url": "https://uap-archives.org/sitemap-pl.xml",
+      "submittedDate": "2026/12/11",
+      "lastReadDate": "2026/12/11",
+      "status": "Success",
+      "detectedPagesShown": 521
+    },
+    {
+      "url": "https://uap-archives.org/sitemap-pages.xml",
+      "submittedDate": "2026/12/11",
+      "lastReadDate": "2026/12/11",
+      "status": "Success",
+      "detectedPagesShown": 92
+    }
+  ],
+  "existingMainSitemap": {
+    "url": "https://uap-archives.org/sitemap.xml",
+    "lastReadDate": "2026/12/11",
+    "status": "Success",
+    "detectedPagesShown": 6865
+  },
+  "directoryRequests": [
+    {
+      "url": "https://uap-archives.org/nl/archive-text/",
+      "beforeRequest": "Discovered, currently not indexed; no prior crawl",
+      "result": "Indexing requested; URL added to priority crawl queue"
+    },
+    {
+      "url": "https://uap-archives.org/pl/archive-text/",
+      "beforeRequest": "URL unknown to Google; no prior crawl",
+      "result": "Indexing requested; URL added to priority crawl queue"
+    }
+  ],
+  "interpretation": "Successful sitemap parsing and accepted crawl requests do not prove new crawling or indexing. Counts overlap with the existing main sitemap and must not be added together as new discoveries."
+}

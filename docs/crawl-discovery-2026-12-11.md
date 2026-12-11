@@ -21,4 +21,12 @@ The purpose of partitioning is to make the crawl inventory explicit and allow pe
 
 `python3 scripts/check-crawl-discovery.py` verifies the complete partition union and byte-compares all generated HTML, existing CSS/JavaScript, original sitemaps and sitemap date state with HEAD. The original page layouts and source content are protected by those comparisons.
 
+## Published verification and Google results
+
+Published commit `600c9f3ce975d73315dff3aab5496eaa8f0e3e4d`; GitHub Pages reported `built`. All 8,294 existing language HTML pages compared byte-identical, along with CSS, JavaScript and original sitemaps. The production audit then verified 72 resources against local bytes: every new sitemap, robots.txt, 13 homepages, 13 existing text directories, 26 representative record pages, original main/video sitemaps and shared CSS/JavaScript. Results are in `crawl-discovery-live-2026-12-11.json`. Ordinary sitemap URLs also returned HTTP 200 with `application/xml` without a verification query.
+
+Search Console successfully read the new sitemap index on December 11. Its first temporary fetch-error state resolved to successful processing, but aggregate child URL counts still showed zero. Separately submitted Dutch and Polish record maps were both successfully read and each displayed 521 detected URLs; the supporting-pages map displayed 92. The unchanged main sitemap was also reread on December 11 and displayed all 6,865 canonical URLs. Counts overlap and are not new indexing gains.
+
+The existing Dutch text directory was reported as discovered but never crawled; the Polish directory was reported as unknown. Both directories already link to all 521 same-language records. Crawl requests for these two URLs were accepted into the priority crawl queue. No bulk record submissions, paid services or recurring monitoring were added. Observations are in `crawl-discovery-google-2026-12-11.json`; actual crawl/indexing effects need a later comparison.
+
 Sources: [Google sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap), [crawlable links](https://developers.google.com/search/docs/crawling-indexing/links-crawlable), [crawl demand and capacity](https://developers.google.com/crawling/docs/crawl-budget), [Search Console example limits](https://support.google.com/webmasters/answer/7440203).
