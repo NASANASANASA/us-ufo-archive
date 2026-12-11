@@ -5,10 +5,11 @@ const sitemapDates = require('./sitemap-dates.js');
 const officialDownload = require('../assets/official-download.js');
 const recordRelations = require('../assets/record-relations.js');
 const searchContent = require('./record-search-content.js');
+const showcaseHtml = require('./showcase-html.js');
 
 const root = path.resolve(__dirname, '..');
 const siteUrl = (process.env.SITE_URL || 'https://uap-archives.org').replace(/\/$/, '');
-const assetVersion = '20261211-links1';
+const assetVersion = '20261211-links2';
 const dutch = require('../assets/locale-nl.json');
 const polish = require('../assets/locale-pl.json');
 const extraLocales = {nl: dutch, pl: polish};
@@ -653,6 +654,7 @@ function normalize(row, index, translations) {
     videoMetadata: videoSourceMetadata[dvidsId || recordDates[recordFormat.titleKey(recordId)]?.dvidsId] || {},
     virin: field(row, ['image virin', 'virin']),
     redaction: /^(true|yes)$/i.test(field(row, ['redaction'])),
+    altText: field(row, ['image alt text','alt text','altText']),
     i18n: Object.fromEntries(generatedDirs.filter(lang => lang !== 'en').map(lang => [lang, translations[lang]?.[index] || {}]))
   };
 }
@@ -1967,6 +1969,21 @@ function buildInteractiveHome(lang, template, docs) {
   template = template.replace(filterRowPattern, () => filterRows.get(filterOrder[filterIndex++]));
   const locale = extraLocales[lang];
   const ui = {...Object.fromEntries(Object.entries(interfaceText).map(([key, values]) => [key, values[langMenuCodes[lang]] || values.en])), ...(locale?.ui || {})};
+  const selections = showcaseHtml.selections(read('assets/site.js'));
+  const initialItems = Object.entries(selections).sort().reverse().flatMap(([release,codes]) => codes.map(code => {
+    const doc=docs.find(item => item.release===release && assetCode(item.id)===code);
+    if(!doc) throw new Error(`Missing carousel record: ${code}`);
+    const entry=staticPreviews[doc.id], original=urls(doc.imageUrl)[0];
+    const preview=entry?.images?.find(image => image.sourceUrl===clean(original))?.url || entry?.preview;
+    if(!preview) throw new Error(`Missing carousel preview: ${code}`);
+    const title=langTitle(doc,lang), releaseLabel=ui['release_'+release.slice(-2)] || release;
+    const alt=doc.previewKind==='pdf-cover'?title:(doc.i18n[lang]?.altZh || doc.altText || doc.id);
+    const onerror="const q=(this.dataset.fallbackSrcs||'').split('|').filter(Boolean);if(q.length){this.src=q.shift();this.dataset.fallbackSrcs=q.join('|')}else{const p=this.closest('.showcase-card');if(p)p.classList.add('broken')};";
+    const date=doc.releaseDate.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})$/);
+    return {release,title,releaseLabel,url:`./records/${doc.slug}/`,date:date?`${date[1].padStart(2,'0')} ${date[2].padStart(2,'0')} ${date[3].slice(-2)}`:doc.releaseDate,
+      imageHtml:`<img src="../${esc(preview.replace(/^\//,''))}" alt="${esc(alt)}" loading="lazy" data-fallback-srcs="" onerror="${esc(onerror)}"><span><b>${esc(releaseLabel)}</b>${esc(title)}</span>`};
+  }));
+  const initialShowcase = showcaseHtml.render(initialItems);
   const accessibility = {en:['Open menu','Close','Abstract radar visualization','Archive pagination'],es:['Abrir menú','Cerrar','Visualización abstracta del radar','Paginación del archivo'],pt:['Abrir menu','Fechar','Visualização abstrata do radar','Páginas do arquivo'],fr:['Ouvrir le menu','Fermer','Visualisation abstraite du radar','Pagination des archives'],de:['Menü öffnen','Schließen','Abstrakte Radardarstellung','Archivseitennavigation'],ru:['Открыть меню','Закрыть','Абстрактная визуализация радара','Навигация по страницам архива'],ar:['افتح القائمة','إغلاق','عرض تجريدي للرادار','صفحات الأرشيف'],nl:['Menu openen','Sluiten','Abstracte radarvisualisatie','Archiefpaginering'],pl:['Otwórz menu','Zamknij','Abstrakcyjna wizualizacja radaru','Strony archiwum'],ja:['メニューを開く','閉じる','抽象的なレーダー表示','アーカイブのページ切替'],ko:['메뉴 열기','닫기','추상 레이더 시각화','기록 페이지 탐색'],'zh-Hans':['打开菜单','关闭','抽象雷达资料可视化','档案分页'],'zh-Hant':['開啟選單','關閉','抽象雷達資料視覺化','檔案分頁']};
   const sourceAccessibility = [['打开菜单','開啟選單'],['关闭','關閉'],['抽象雷达资料可视化','抽象雷達資料視覺化'],['档案分页','檔案分頁']];
   const latestBundle = releaseDownloadBundles.at(-1);
@@ -1977,6 +1994,7 @@ function buildInteractiveHome(lang, template, docs) {
     .replace(/href="\.\.\/"/g, 'href="../"');
   const fallbackRows = [...docs].sort((a, b) => b.release.localeCompare(a.release)).slice(0, 20).map(doc => `<tr class="record-link-row" data-static-fallback="true" data-record-id="${esc(doc.id)}" data-record-url="./records/${doc.slug}/"><td class="fname" colspan="6"><a class="db-record-link" href="./records/${doc.slug}/">${esc(langTitle(doc, lang))}</a></td></tr>`).join('\n');
   return template
+    .replace(/(<div\b[^>]*id="showcase-(?:tabs|track|dots)"[^>]*>)[\s\S]*?(<\/div>)/g, '$1$2')
     .replace(/\s*<link\b[^>]*(?:fonts\.googleapis\.com|fonts\.gstatic\.com)[^>]*>/g, '')
     .replace(/(<tbody id="db-tbody">)[\s\S]*?(<\/tbody>)/, (_, open, close) => open + fallbackRows + close)
     .replace(/\s*<p\b[^>]*id="archive-load-fallback"[^>]*>[\s\S]*?<\/p>/g, '')
@@ -2069,7 +2087,10 @@ function buildInteractiveHome(lang, template, docs) {
     .replace(/(<span id="showcase-date">)[^<]*(<\/span>)/, (_, open, close) => open + '[' + latestDateCode + ']' + close)
     .replace(/(<details\b[^>]*class="[^"]*\blang-menu\b[^"]*"[^>]*>\s*<summary>)[\s\S]*?(<\/summary>)/g, (_, open, close) => open + esc(ui.lang_label || text[lang].language) + close)
     .replace(/aria-label="([^"]*)"/g, (all, value) => { const index = sourceAccessibility.findIndex(labels => labels.includes(value)); return index < 0 ? all : `aria-label="${esc(accessibility[lang][index])}"`; })
-    .replace(/(<select id="db-release">)[\s\S]*?(<\/select>)/, (_, open, close) => open + `<option value="all" data-i18n="opt_all_release">${esc(ui.opt_all_release)}</option>` + releaseDownloadBundles.map(bundle => `<option value="RELEASE ${bundle.release}" data-i18n="release_${bundle.release}">${esc(ui['release_' + bundle.release])}</option>`).join('') + close);
+    .replace(/(<select id="db-release">)[\s\S]*?(<\/select>)/, (_, open, close) => open + `<option value="all" data-i18n="opt_all_release">${esc(ui.opt_all_release)}</option>` + releaseDownloadBundles.map(bundle => `<option value="RELEASE ${bundle.release}" data-i18n="release_${bundle.release}">${esc(ui['release_' + bundle.release])}</option>`).join('') + close)
+    .replace(/(<p id="showcase-summary">)[\s\S]*?(<\/p>)/,(_,open,close)=>open+initialShowcase.summary+close)
+    .replace(/(<span id="showcase-date">)[\s\S]*?(<\/span>)/,(_,open,close)=>open+initialShowcase.date+close)
+    .replace(/(<div\b[^>]*id="showcase-(tabs|track|dots)"[^>]*>)[\s\S]*?(<\/div>)/g,(_,open,key,close)=>open+initialShowcase[key]+close);
 }
 
 function recordDateLabel(doc, lang) { return doc.detailDate?.kind === 'dateTaken' ? dateTakenLabel(lang) : text[lang].date; }

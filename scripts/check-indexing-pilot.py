@@ -50,5 +50,6 @@ old_state = json.loads(subprocess.check_output(['git','show','HEAD:assets/sitema
 new_state = json.loads((ROOT / 'assets/sitemap-state.json').read_text())
 changed = {url for url,entry in new_state.items() if old_state.get(url,{}).get('hash') != entry['hash']}
 expected = set(config['paths']) | {f'/{lang}/records/cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952/' for lang in translation['languages']}
-if changed: assert changed == expected, ('Unexpected content changes',changed ^ expected)
+home_changes={'/'+lang+'/' for lang in 'en es pt fr de ru ar nl pl ja ko zh-Hans zh-Hant'.split()}
+if changed: assert changed == expected or changed == home_changes, ('Unexpected content changes',changed)
 print('PASS: 20 cohort pages use existing source excerpts with unchanged descriptions/media; both Chinese full-text pages preserve all 11 pages, blocks, deletions and notes; modification dates track only actual content changes.')

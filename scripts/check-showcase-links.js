@@ -38,6 +38,14 @@ function runtime(source) {
   return {context,nodes};
 }
 const before=runtime(previous),after=runtime(current);
+const showcase = require('./showcase-html.js');
+assert.deepEqual(showcase.selections(current),codes(current));
+const staticMarkup = showcase.render(items.map(item=>({
+  ...item,title:item.id,releaseLabel:item.release,date:item.releaseDate,
+  imageHtml:`<img src="${escape(item.url)}cover.jpg" alt="${escape(item.id)}"><span><b>${escape(item.release)}</b>${escape(item.id)}</span>`
+})));
+for(const key of ['tabs','track','dots','summary']) assert.equal(staticMarkup[key],after.nodes['showcase-'+key].innerHTML,`Static/runtime markup parity: ${key}`);
+assert.equal(staticMarkup.date,after.nodes['showcase-date'].textContent);
 const layout = markup => ({
   classes:[...markup.matchAll(/class="([^"]*)"/g)].map(m=>m[1]),
   images:[...markup.matchAll(/<img\b[^>]*src="([^"]+)"/g)].map(m=>m[1]),
@@ -67,5 +75,22 @@ vm.runInNewContext('(function(){'+keydown+'}).call(link)',{event:{key:' ',preven
 assert.ok(prevented);assert.equal(clicks,1);
 const css=fs.readFileSync(path.join(root,'assets/style.css'),'utf8');
 const oldCss=execFileSync('git',['show','HEAD:assets/style.css'],{cwd:root,encoding:'utf8'});
-assert.equal(css.replaceAll('.showcase-tabs :is(button,a)','.showcase-tabs button').replaceAll('.showcase-dots :is(button,a)','.showcase-dots button').replace('.showcase-tabs a,.showcase-dots a{display:block;text-decoration:none}','').trim(),oldCss.trim());
+const cssCore = value => value.replaceAll('.showcase-tabs :is(button,a)','.showcase-tabs button').replaceAll('.showcase-dots :is(button,a)','.showcase-dots button').replace('.showcase-tabs a,.showcase-dots a{display:block;text-decoration:none}','').trim();
+assert.equal(cssCore(css),cssCore(oldCss));
+const langs='en es pt fr de ru ar nl pl ja ko zh-Hans zh-Hant'.split(' ');
+const canonicalSet=new Set([...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]));
+for(const lang of langs) {
+  const source=fs.readFileSync(path.join(root,lang,'index.html'),'utf8');
+  const section=source.match(/<section class="release-showcase"[^>]*>([\s\S]*?)<\/section>/)[1];
+  const urls=[...section.matchAll(/href="([^"]+)"/g)].map(m=>new URL(m[1],`https://uap-archives.org/${lang}/`).href);
+  assert.equal(new Set(urls).size,40,lang);
+  assert.ok(urls.every(url=>canonicalSet.has(url)),lang);
+  assert.equal((section.match(/class="showcase-card /g)||[]).length,5,lang);
+  assert.equal((section.match(/role="tab"/g)||[]).length,8,lang);
+  assert.equal((section.match(/aria-label="Showcase navigation"/g)||[]).length,lang==='pl'||lang==='nl'?0:1,lang);
+  for(const image of section.matchAll(/<img\b[^>]*src="([^"]+)"/g)) {
+    const file=new URL(image[1],`https://uap-archives.org/${lang}/`).pathname;
+    assert.ok(fs.existsSync(path.join(root,file)),file);
+  }
+}
 console.log('PASS: all 40 original featured records have real links; existing control layout/image/text output and CSS values preserved; normal click, modifier/middle click and Space activation behave correctly; archive logic and selections unchanged.');
