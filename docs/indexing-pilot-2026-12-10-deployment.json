@@ -1,0 +1,126 @@
+{
+  "commit": "02304c67ba7c39f356e766e9e3644507880e3904",
+  "cacheVerificationMarker": "02304c67ba",
+  "resources": [
+    {
+      "path": "/ja/records/dow-uap-d075-mission-report-gulf-of-aden-july-2024/",
+      "sha256": "962e0ebf849f5f7b883850d70056b6fa6c47b7e3bed5cf43a92ccb7bc8a14f08",
+      "matchesLocal": true
+    },
+    {
+      "path": "/es/records/dow-uap-pr080-20-october-2020-callsign-callsign-observes-uap/",
+      "sha256": "2da9a240425043b99f193537149d9c5f4a333b24b835bd262b947bc0d6bd2725",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/records/nasa-uap-d003-gemini-7-transcript-1965/",
+      "sha256": "9fd4d0751d3b276daa7b107bc0a39040319d0df06592d5926809939dd46fa24e",
+      "matchesLocal": true
+    },
+    {
+      "path": "/de/records/fbi-photo-b004/",
+      "sha256": "1de1e425ae76c5e033b8b85a9fb7f1bdc26958a9e8f48ee1b95f1dd5fcb81cde",
+      "matchesLocal": true
+    },
+    {
+      "path": "/pt/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "sha256": "ac9afae4c117da23ba4f07aee190876ac6d70a0506f21362086e4e98ec256b5c",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ar/records/fbi-photo-b003/",
+      "sha256": "9d28b4b7b19a7759b2c15855806c91c0eaf0ab1cddc2e72fac31e90a30cc462d",
+      "matchesLocal": true
+    },
+    {
+      "path": "/fr/records/dow-uap-pr083-7-october-2020-callsign-observes-uap/",
+      "sha256": "941b8f0ba757b0eadad644c70549e9c9b724490e0aba37630b0956fa9e0f932b",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hant/records/dow-uap-d064-mission-report-iran-november-2020/",
+      "sha256": "0ce05acd9fd5d8310c0fb775dd27f4cf0328616a45502a91014af392f28ac729",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hans/records/dow-uap-pr034-unresolved-uap-report-greece-october-2023/",
+      "sha256": "2bd1bf2ae6f852c3348140f7b5ad762858c8b6e64fea7d4258ac998b52d398b5",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/fbi-photo-a001/",
+      "sha256": "6cdbce496be34b754bd725702ddc3060c6ba06e488e007084ff94089e1de94fe",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/records/nasa-uap-d012-mercury-atlas-8-audio-excerpt-october-3-1962/",
+      "sha256": "3c62feb607edb3cb0a3f680a8320640bdf68c62ff92a6565fe3907ab83076a36",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/38-143685-box-incident-summaries-101-172/",
+      "sha256": "e130f52d524bb6b2835653ef4b4cb8c17177627b33066a5fbe2c21b5c988f09c",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/dow-uap-d048-department-of-the-air-force-report-1996/",
+      "sha256": "a69b50a55fea8c4e6eea473a875a6f68dafbe42cffcdbcea36815fa4ec6c6577",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/records/341-110448-records-relating-to-the-collection-and-dissemination-of-intelligence-1948-1955-ts-cont-no-2-2-5300-2-5399/",
+      "sha256": "3f53b38f4d35d467ca9fe4c19e2bd56eaf7c19129f075f3527728888762a9678",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ar/records/nasa-uap-d022-gemini-9-debriefing-1966/",
+      "sha256": "c1144500f4a869f048c52248d2e645aa6d919a1dacbffd28fca831e97c6ae822",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/cia-uap-015-project-blue-book-special-report-no-14-analysis-of-reports-of-unidentified-aerial-objects/",
+      "sha256": "e476d02748a529cd3ce3fda9163c052f6882e605790eb0b0787e74f3b6f70283",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "sha256": "e2be6cb64b140e5eb8d5a36eb9d3a148fb12fed61265464f8e998779ffa5275a",
+      "matchesLocal": true
+    },
+    {
+      "path": "/en/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/",
+      "sha256": "52a13f71d99308ad8d0866a120ee1f524d269f6129054cfd5e67df46c912dfc3",
+      "matchesLocal": true
+    },
+    {
+      "path": "/ja/records/nasa-uap-d016-preliminary-gemini-4-crew-debriefing-part-i-1965/",
+      "sha256": "3a8616f2a2eebefb38564debacc6faab6905fc369e1a775d93ce4c4da50365a8",
+      "matchesLocal": true
+    },
+    {
+      "path": "/es/records/dow-uap-d049-launch-summary-vandenberg-afb-2000/",
+      "sha256": "01d7c6b96d7a437016b533c4a3fdd4419f9a6c6ea5c8944d77d7096012412b6b",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hans/records/cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952/",
+      "sha256": "920455a2d29b28488d35c10113409c522d6c85203ceaaf63cc9c8ea02d44aaf7",
+      "matchesLocal": true
+    },
+    {
+      "path": "/zh-Hant/records/cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952/",
+      "sha256": "9937662c42afbb29ad9e2a6ed503f6fd610eeab016938ec6595d498d965ec29c",
+      "matchesLocal": true
+    },
+    {
+      "path": "/assets/style.css",
+      "sha256": "35967627503d196f2d2f086d0423f8fb65a5833aa8b38950dd2e153b7a86b1e0",
+      "matchesLocal": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "sha256": "6c7da230066f6af971f2cc308e8074e7a6d33d0c5eb71fb41a66b586fad8555b",
+      "matchesLocal": true
+    }
+  ]
+}

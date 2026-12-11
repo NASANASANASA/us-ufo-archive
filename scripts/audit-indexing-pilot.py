@@ -19,12 +19,13 @@ def extract(source, pattern):
     match = re.search(pattern, source, re.S)
     return html.unescape(match[1]) if match else ''
 
-def inspect(path, live):
+def inspect(path, live, cache_bust=''):
     url = SITE + path
     status = None
     headers = {}
     if live:
-        with urllib.request.urlopen(url, timeout=40) as response:
+        request_url = url + ('?verify=' + cache_bust if cache_bust else '')
+        with urllib.request.urlopen(request_url, timeout=40) as response:
             status = response.status
             headers = dict(response.headers.items())
             source = response.read().decode()
@@ -62,10 +63,11 @@ def inspect(path, live):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--live', action='store_true')
+    parser.add_argument('--cache-bust', default='', help='Public cache verification marker')
     parser.add_argument('--output', type=pathlib.Path, required=True)
     args = parser.parse_args()
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        records = list(pool.map(lambda p:inspect(p,args.live), CONFIG['paths']))
+        records = list(pool.map(lambda p:inspect(p,args.live,args.cache_bust), CONFIG['paths']))
     output = {'baselineExport':CONFIG['baselineExport'], 'reportUpdated':CONFIG['reportUpdated'],
               'mode':'live' if args.live else 'local', 'records':records,
               'interpretation':'These checks establish technical eligibility, not the reason for exclusion or a guarantee of indexing.'}

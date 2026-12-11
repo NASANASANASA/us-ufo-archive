@@ -1,0 +1,30 @@
+{
+  "observedDate": "2026-12-11",
+  "property": "sc-domain:uap-archives.org",
+  "requests": [
+    {
+      "url": "https://uap-archives.org/zh-Hans/records/cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952/",
+      "beforeRequest": "URL unknown to Google",
+      "result": "Indexing requested; URL added to priority crawl queue"
+    },
+    {
+      "url": "https://uap-archives.org/zh-Hant/records/cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952/",
+      "beforeRequest": "URL unknown to Google",
+      "result": "Indexing requested; URL added to priority crawl queue"
+    },
+    {
+      "url": "https://uap-archives.org/pt/records/cia-uap-004-case-17708-closed-and-dr-leon-davidson/",
+      "beforeRequest": "Crawled, currently not indexed; last crawl July 28, 2026; fetch successful and indexing allowed; sitemap field reports a temporary processing error",
+      "result": "Indexing requested; URL added to priority crawl queue"
+    }
+  ],
+  "sitemap": {
+    "url": "https://uap-archives.org/sitemap.xml",
+    "submissionResult": "Sitemap submitted successfully",
+    "submittedDateShown": "2026/12/11",
+    "lastReadShown": "2026/12/05",
+    "statusShown": "Success",
+    "interpretation": "Submission accepted; the last-read date had not yet updated, so this does not establish processing of the new sitemap."
+  },
+  "interpretation": "These are accepted submission results, not proof of indexing or a measured indexing increase."
+}
