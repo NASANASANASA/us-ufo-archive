@@ -147,5 +147,11 @@
     return parsed ? render(parsed) : String(value || '').trim();
   }
 
-  return {normalizeDescription, descriptionHtml, titleKey, detailDate, parseDate, formatDate};
+  function dateYear(value) {
+    let parsed = parseDate(value);
+    while (parsed?.values?.length) parsed = parsed.values[0];
+    return parsed?.year ? String(parsed.year) : (String(value || '').match(/(?:19|20)\d{2}/)?.[0] || '');
+  }
+
+  return {normalizeDescription, descriptionHtml, titleKey, detailDate, parseDate, formatDate, dateYear};
 });

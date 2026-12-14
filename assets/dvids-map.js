@@ -151,5 +151,8 @@ const DVIDS_MP4 = {
   "1014117": "https://d34w7g4gy10iej.cloudfront.net/video/2607/DOD_111830092/DOD_111830092.mp4",
   "1030270": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112157906/DOD_112157906.mp4",
   "1030274": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112158011/DOD_112158011.mp4",
-  "1030277": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112158018/DOD_112158018.mp4"
+  "1030277": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112158018/DOD_112158018.mp4",
+  "1032655": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708.mp4",
+  "1032660": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725.mp4",
+  "1032662": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747.mp4"
 };

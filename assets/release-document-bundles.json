@@ -91,5 +91,14 @@
     "sha256": "4351478a8a82362773783ae6d0644297e6da86f4f537e8e07181901590efeb1d",
     "officialSourceUrl": "https://www.war.gov/medialink/ufo/release_08_documents.zip",
     "downloadSource": "official"
+  },
+  "09": {
+    "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents_release09_dec-11.zip",
+    "filename": "release_09_documents.zip",
+    "sourceFilename": "documents_release09_dec-11.zip",
+    "size": 387451933,
+    "sha256": "706f45044053c9b235dfc02edcda84db84d0766e34dbccb15cc3367c514b27d5",
+    "officialSourceUrl": "https://www.war.gov/medialink/ufo/121126/release-09/documents_release09_dec-11.zip",
+    "downloadSource": "official"
   }
 }

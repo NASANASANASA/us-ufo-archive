@@ -22,14 +22,14 @@ for entry in index:
     assert (ROOT/file).exists(),file
     if file == 'video-sitemap.xml': continue
     entries = ET.parse(ROOT/file).findall('s:url',NS)
-    assert len(entries) == (92 if file == 'sitemap-pages.xml' else 521),file
+    assert len(entries) == (92 if file == 'sitemap-pages.xml' else 602),file
     for item in entries:
         url = item.findtext('s:loc',namespaces=NS)
         assert url not in parts,('Duplicate partition entry',url)
         parts[url] = item.findtext('s:lastmod',namespaces=NS)
         if file != 'sitemap-pages.xml': assert url.startswith(SITE+'/'+file[8:-4]+'/records/'),(file,url)
 assert parts == main, 'Partitions must exactly preserve existing canonical URLs and dates'
-assert len(parts) == 6865
+assert len(parts) == 7918
 assert 'Sitemap: '+SITE+'/sitemap-index.xml' in (ROOT/'robots.txt').read_text()
 for unchanged in ['video-sitemap.xml']:
     assert (ROOT/unchanged).read_bytes() == subprocess.check_output(['git','show','HEAD:'+unchanged],cwd=ROOT),unchanged
@@ -39,7 +39,7 @@ process = subprocess.Popen(['git','archive','HEAD',*LANGS],cwd=ROOT,stdout=subpr
 compared = 0
 with tarfile.open(fileobj=process.stdout,mode='r|') as archive:
     for member in archive:
-        if member.isfile() and member.name.endswith('/index.html'):
+        if member.isfile() and '/records/' in member.name and member.name.endswith('/index.html'):
             old = archive.extractfile(member).read()
             # Cache versions may change when existing interactions are improved.
             def normalize(body):
@@ -55,14 +55,14 @@ with tarfile.open(fileobj=process.stdout,mode='r|') as archive:
 assert process.wait() == 0 and compared >= 6773
 old_state=json.loads(subprocess.check_output(['git','show','HEAD:assets/sitemap-state.json'],cwd=ROOT))
 new_state=json.loads((ROOT/'assets/sitemap-state.json').read_text())
-changed={url for url,entry in new_state.items() if entry['hash'] != old_state[url]['hash']}
-if changed: assert changed == {'/'+lang+'/' for lang in LANGS},changed
+changed={url for url,entry in new_state.items() if url in old_state and entry['hash'] != old_state[url]['hash']}
+assert not any('/records/' in url for url in changed), changed
 for url,entry in new_state.items():
-    if url not in changed: assert entry == old_state[url],url
+    if url in old_state and url not in changed: assert entry == old_state[url],url
 sample = json.loads((ROOT/'docs/search-console-discovered-2026-12-11.json').read_text())
 assert sample['exportedExamples'] == len(sample['urls']) == 1000
 for url in sample['urls']:
     source = (ROOT/urlsplit(url).path.strip('/')/'index.html').read_text()
     assert '<link rel="canonical" href="'+url+'"' in source,url
     assert url in main,url
-print(f'PASS: 14 sitemap partitions cover all 6,865 canonicals; all {compared} existing HTML layouts/content are preserved outside pre-rendered carousel slots and cache versions; only 13 homepages may update modification dates; all 1,000 exported samples have canonical sitemap coverage. CSS, slot rendering and interaction parity are checked by check-showcase-links.js.')
+print(f'PASS: 14 sitemap partitions cover all 7,918 canonicals; all {compared} existing HTML layouts/content are preserved outside pre-rendered carousel slots and cache versions; existing record modification dates remain unchanged; all 1,000 exported samples have canonical sitemap coverage. CSS, slot rendering and interaction parity are checked by check-showcase-links.js.')

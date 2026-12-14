@@ -19,7 +19,8 @@
   }
   function matchesYear(date, selected) {
     if (selected === 'all') return true;
-    const year = (String(date || '').match(/\d{4}/) || [''])[0];
+    const format = typeof module === 'object' && module.exports ? require('./record-format.js') : globalThis.UAP_RECORD_FORMAT;
+    const year = format.dateYear(date);
     if (selected === 'undated') return !year;
     return /^\d{4}$/.test(selected) ? year === selected : !!year && `${Math.floor(Number(year) / 10) * 10}s` === selected;
   }

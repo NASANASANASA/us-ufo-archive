@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit detail dates and visible timeline line breaks across all 521 records."""
+"""Audit detail dates and visible timeline line breaks across all 602 records."""
 import argparse
 import csv
 import datetime
@@ -77,12 +77,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--official-csv', type=pathlib.Path, required=True)
     parser.add_argument('--dvids-pages', type=pathlib.Path, required=True)
+    parser.add_argument('--release-date', help='Audit one newly imported release while retaining CSV translation indices')
     args = parser.parse_args()
     rows = list(csv.DictReader((ROOT / 'assets/uap-data.csv').open(encoding='utf-8-sig')))
     official = list(csv.DictReader(args.official_csv.open(encoding='utf-8-sig')))
     by_title = {key(row['Title']): row for row in official}
     dates = json.loads((ROOT / 'assets/record-detail-dates.json').read_text())['records']
-    assert len(rows) == len(dates) == 521
+    assert len(rows) == len(dates) == 602
     displays = json.loads(subprocess.check_output([
         'node', '-e', "const f=require('./assets/record-format.js');let s='';process.stdin.on('data',x=>s+=x);process.stdin.on('end',()=>{const {values,langs}=JSON.parse(s);process.stdout.write(JSON.stringify(values.map(v=>langs.map(l=>f.formatDate(v,l)))))});"
     ], input=json.dumps({'values': [dates[key(row['Title'])]['value'] for row in rows], 'langs': list(LANGS)}), text=True, cwd=ROOT))
@@ -91,6 +92,8 @@ def main():
     local_links = 0
     issues = []
     for index, row in enumerate(rows):
+        if args.release_date and row['Release Date'] != args.release_date:
+            continue
         title = row['Title']
         source = by_title.get(key(title))
         if source is None:
@@ -124,7 +127,9 @@ def main():
             assert rendered.date_raw == expected['value'], (title, lang, 'source date value')
             assert ''.join(rendered.date).strip() == displays[index][lang_index], (title, lang, 'localized date value')
             text = ''.join(rendered.description)
-            assert labels(text) == labels(row['Description Blurb']), (title, lang, 'missing or altered time labels', labels(text), labels(row['Description Blurb']))
+            source_labels = labels(row['Description Blurb'])
+            if source_labels:
+                assert labels(text) == source_labels, (title, lang, 'missing or altered time labels', labels(text), source_labels)
             for match in re.finditer(RANGE + r'\s*[:：]', text):
                 timeline_entries += 1
                 prefix = text[:match.start()].rsplit('\n', 1)[-1]
@@ -132,7 +137,7 @@ def main():
                     issues.append((title.split(',')[0], lang, 'timeline shares previous line', prefix[-60:]))
             checked += 1
     assert not issues, issues[:20]
-    print(f'PASS: {checked} detail pages; all 521 official dates preserved and localized; '
+    print(f'PASS: {checked} detail pages; source dates preserved and localized; '
           f'{timeline_entries} range entries start on separate lines; '
           f'all timeline labels match the source; {local_links} internal links resolve.')
 

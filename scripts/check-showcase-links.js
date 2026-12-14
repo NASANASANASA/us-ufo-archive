@@ -7,10 +7,11 @@ const root = path.resolve(__dirname, '..');
 const current = fs.readFileSync(path.join(root,'assets/site.js'),'utf8');
 const previous = execFileSync('git',['show','HEAD:assets/site.js'],{cwd:root,encoding:'utf8'});
 const initializer = source => source.slice(source.indexOf('  function initShowcase()'),source.indexOf('  function renderModalAd('));
-assert.equal(current.split('  function initShowcase()')[0],previous.split('  function initShowcase()')[0]);
+assert.equal(initializer(current),initializer(previous), 'Existing carousel interactions remain unchanged');
 assert.equal(current.slice(current.indexOf('  function renderModalAd(')),previous.slice(previous.indexOf('  function renderModalAd(')));
 const codes = source => JSON.parse(source.match(/const curatedShowcaseCodes=(\{[\s\S]*?\n  \});/)[1]);
-assert.deepEqual(codes(current),codes(previous));
+for(const [release,selected] of Object.entries(codes(previous))) assert.deepEqual(codes(current)[release],selected,release);
+assert.equal(Object.keys(codes(current)).length,9);
 const byCode = new Map();
 for (const dir of fs.readdirSync(path.join(root,'en/records'))) {
   const source = fs.readFileSync(path.join(root,'en/records',dir,'index.html'),'utf8');
@@ -23,7 +24,7 @@ const items = Object.entries(codes(current)).sort().reverse().flatMap(([release,
   assert.ok(byCode.has(code),code);
   return {...byCode.get(code),release,releaseDate:'11/20/26'};
 }));
-assert.equal(items.length,40);
+assert.equal(items.length,45);
 const escape = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function runtime(source) {
   const nodes = Object.fromEntries(['release-showcase','showcase-track','showcase-dots','showcase-summary','showcase-date','showcase-tabs','showcase-title'].map(id=>[id,{innerHTML:'',textContent:''}]));
@@ -57,10 +58,10 @@ for(const id of ['showcase-tabs','showcase-track','showcase-dots','showcase-summ
 const urls = new Set(items.map(d=>escape(d.url)));
 for(const id of ['showcase-tabs','showcase-track','showcase-dots']) {
   const links = [...after.nodes[id].innerHTML.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m=>m[1]);
-  assert.equal(links.length,id==='showcase-tabs'?8:id==='showcase-track'?5:40,id);
+  assert.equal(links.length,id==='showcase-tabs'?9:id==='showcase-track'?5:45,id);
   assert.ok(links.every(url=>urls.has(url)),id);
 }
-assert.equal(new Set([...after.nodes['showcase-dots'].innerHTML.matchAll(/href="([^"]+)"/g)].map(m=>m[1])).size,40);
+assert.equal(new Set([...after.nodes['showcase-dots'].innerHTML.matchAll(/href="([^"]+)"/g)].map(m=>m[1])).size,45);
 for(const attributes of [{},{button:1},{metaKey:true},{ctrlKey:true},{shiftKey:true},{altKey:true},{defaultPrevented:true}]) {
   const run=runtime(current); let prevented=false;
   const event={button:0,defaultPrevented:false,preventDefault(){prevented=true},...attributes};
@@ -83,14 +84,14 @@ for(const lang of langs) {
   const source=fs.readFileSync(path.join(root,lang,'index.html'),'utf8');
   const section=source.match(/<section class="release-showcase"[^>]*>([\s\S]*?)<\/section>/)[1];
   const urls=[...section.matchAll(/href="([^"]+)"/g)].map(m=>new URL(m[1],`https://uap-archives.org/${lang}/`).href);
-  assert.equal(new Set(urls).size,40,lang);
+  assert.equal(new Set(urls).size,45,lang);
   assert.ok(urls.every(url=>canonicalSet.has(url)),lang);
   assert.equal((section.match(/class="showcase-card /g)||[]).length,5,lang);
-  assert.equal((section.match(/role="tab"/g)||[]).length,8,lang);
+  assert.equal((section.match(/role="tab"/g)||[]).length,9,lang);
   assert.equal((section.match(/aria-label="Showcase navigation"/g)||[]).length,lang==='pl'||lang==='nl'?0:1,lang);
   for(const image of section.matchAll(/<img\b[^>]*src="([^"]+)"/g)) {
     const file=new URL(image[1],`https://uap-archives.org/${lang}/`).pathname;
     assert.ok(fs.existsSync(path.join(root,file)),file);
   }
 }
-console.log('PASS: all 40 original featured records have real links; existing control layout/image/text output and CSS values preserved; normal click, modifier/middle click and Space activation behave correctly; archive logic and selections unchanged.');
+console.log('PASS: all 45 featured records have real links; existing control layout/image/text output and CSS values preserved; normal click, modifier/middle click and Space activation behave correctly; existing selections and carousel interactions unchanged.');

@@ -56,6 +56,11 @@ assert.equal(format.formatDate('Undated', 'zh-Hant'), '日期不詳');
 assert.equal(format.parseDate('2/30/2025'), null);
 assert.equal(format.parseDate('2025-13-01'), null);
 assert.equal(format.parseDate('2025-00-01'), null);
+assert.equal(format.dateYear('7/20/52'), '1952');
+assert.equal(format.dateYear('7/18/05'), '2005');
+assert.equal(format.dateYear('1952-1953'), '1952');
+assert.equal(format.dateYear('Undated'), '');
+assert.equal(format.formatDate('7/20/52', 'zh-Hans'), '1952年7月20日');
 assert.deepEqual(format.parseDate('July, 2008'), {kind: 'date', year: 2008, month: 7});
 assert.deepEqual(format.parseDate('1955'), {kind: 'date', year: 1955});
 for (const entry of Object.values(JSON.parse(fs.readFileSync(require.resolve('../assets/record-detail-dates.json'))).records))

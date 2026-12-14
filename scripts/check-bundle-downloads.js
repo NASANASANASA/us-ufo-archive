@@ -9,7 +9,7 @@ const vm = require('node:vm');
     importScripts: () => vm.runInContext(fs.readFileSync('assets/release-bundles.js', 'utf8'), context),
     fetch: () => assert.fail('Official downloads must not be proxied')});
   vm.runInContext(fs.readFileSync('bundle-download-worker.js', 'utf8'), context);
-  const names = Array.from({length: 8}, (_, i) => [`release_0${i + 1}_documents.zip`, ...(i !== 6 ? [`release_0${i + 1}_videos.zip`] : [])]).flat();
+  const names = Array.from({length: 9}, (_, i) => [`release_0${i + 1}_documents.zip`, ...(i !== 6 ? [`release_0${i + 1}_videos.zip`] : [])]).flat();
   assert.deepEqual(Object.keys(self.UAP_BUNDLES), names);
   async function request(name, method = 'GET') {
     let response;
@@ -47,5 +47,5 @@ const vm = require('node:vm');
   const helper = fs.readFileSync('assets/bundle-download.js', 'utf8');
   assert(!helper.includes('preventDefault'));
   assert(!helper.includes('fetch('));
-  console.log('PASS: all 15 bundle links across 13 languages use official sources; legacy URLs redirect safely without proxying or requiring CORS.');
+  console.log('PASS: all 17 bundle links across 13 languages use official sources; legacy URLs redirect safely without proxying or requiring CORS.');
 })().catch(error => {console.error(error); process.exitCode = 1;});

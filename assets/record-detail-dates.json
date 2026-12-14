@@ -3432,11 +3432,508 @@
       "sourceUrl": "https://www.dvidshub.net/video/1030277",
       "dvidsId": "1030277",
       "sourceDateText": "11.18.2026"
+    },
+    "DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/20/52",
+      "officialTitle": "DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D218, Air Intelligence Information Report, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/21/52",
+      "officialTitle": "DOW-UAP-D218, Air Intelligence Information Report, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D226, Air Intelligence Information Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/25/52",
+      "officialTitle": "DOW-UAP-D226, Air Intelligence Information Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/14/52",
+      "officialTitle": "DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D245, Flying Object Report, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/29/52",
+      "officialTitle": "DOW-UAP-D245, Flying Object Report, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/26/52",
+      "officialTitle": "DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/27/52",
+      "officialTitle": "DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/6/52",
+      "officialTitle": "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D261, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "8/11/52",
+      "officialTitle": "DOW-UAP-D261, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D276, Smoke Object AARO Memorandum for Record, 2026": {
+      "kind": "incidentDate",
+      "value": "7/18/05",
+      "officialTitle": "DOW-UAP-D276, Smoke Object AARO Memorandum for Record, 2026",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-PR171, General Samford Press Conference, Part 1, Washington, D.C., 1952": {
+      "kind": "dateTaken",
+      "value": "1952-07-29",
+      "officialTitle": "DOW-UAP-PR171, General Samford Press Conference, Part 1, Washington, D.C., 1952",
+      "sourceUrl": "https://www.dvidshub.net/video/1032655",
+      "dvidsId": "1032655",
+      "sourceDateText": "07.29.1952"
+    },
+    "DOW-UAP-PR172, General Samford Press Conference, Part 2, Washington, D.C., 1952": {
+      "kind": "dateTaken",
+      "value": "1952-07-29",
+      "officialTitle": "DOW-UAP-PR172, General Samford Press Conference, Part 2, Washington, D.C., 1952",
+      "sourceUrl": "https://www.dvidshub.net/video/1032660",
+      "dvidsId": "1032660",
+      "sourceDateText": "07.29.1952"
+    },
+    "DOW-UAP-PR173, General Samford Press Conference, Part 3, Washington, D.C., 1952": {
+      "kind": "dateTaken",
+      "value": "1952-07-29",
+      "officialTitle": "DOW-UAP-PR173, General Samford Press Conference, Part 3, Washington, D.C., 1952",
+      "sourceUrl": "https://www.dvidshub.net/video/1032662",
+      "dvidsId": "1032662",
+      "sourceDateText": "07.29.1952"
+    },
+    "DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952": {
+      "kind": "incidentDate",
+      "value": "8/1/52",
+      "officialTitle": "DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/20/52",
+      "officialTitle": "DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D217, Air Intelligence Information Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/12/52",
+      "officialTitle": "DOW-UAP-D217, Air Intelligence Information Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D219, Air Intelligence Information Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/10/52",
+      "officialTitle": "DOW-UAP-D219, Air Intelligence Information Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D220, Air Intelligence Information Report, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/28/52",
+      "officialTitle": "DOW-UAP-D220, Air Intelligence Information Report, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/26/52",
+      "officialTitle": "DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/26/52",
+      "officialTitle": "DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D223, Air Intelligence Information Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/13/52",
+      "officialTitle": "DOW-UAP-D223, Air Intelligence Information Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D224, Air Intelligence Information Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/23/52",
+      "officialTitle": "DOW-UAP-D224, Air Intelligence Information Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/26/52",
+      "officialTitle": "DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D227, Air Intelligence Information Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/25/52",
+      "officialTitle": "DOW-UAP-D227, Air Intelligence Information Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "8/11/52",
+      "officialTitle": "DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D229, Flying Object Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "8/5/52",
+      "officialTitle": "DOW-UAP-D229, Flying Object Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D230, Flying Object Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/5/52",
+      "officialTitle": "DOW-UAP-D230, Flying Object Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/7/52",
+      "officialTitle": "DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D232, Flying Object Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "9/12/52",
+      "officialTitle": "DOW-UAP-D232, Flying Object Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D234, Flying Object Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/18/52",
+      "officialTitle": "DOW-UAP-D234, Flying Object Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/20/52",
+      "officialTitle": "DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D236, Flying Object Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/19/52",
+      "officialTitle": "DOW-UAP-D236, Flying Object Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/23/52",
+      "officialTitle": "DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952": {
+      "kind": "incidentDate",
+      "value": "7/23/52",
+      "officialTitle": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/24/52",
+      "officialTitle": "DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D240, Flying Object Report, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/27/52",
+      "officialTitle": "DOW-UAP-D240, Flying Object Report, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D241, Flying Object Report, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/27/52",
+      "officialTitle": "DOW-UAP-D241, Flying Object Report, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D242, Flying Object Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/28/52",
+      "officialTitle": "DOW-UAP-D242, Flying Object Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D243, Flying Object Report, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/27/52",
+      "officialTitle": "DOW-UAP-D243, Flying Object Report, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D244, Flying Object Report, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/29/52",
+      "officialTitle": "DOW-UAP-D244, Flying Object Report, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D246, Flying Object Report, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/31/52",
+      "officialTitle": "DOW-UAP-D246, Flying Object Report, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D247, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "7/28/52",
+      "officialTitle": "DOW-UAP-D247, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/27/52",
+      "officialTitle": "DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D249, Project Blue Book Case File, Maryland, 1952": {
+      "kind": "incidentDate",
+      "value": "7/29/52",
+      "officialTitle": "DOW-UAP-D249, Project Blue Book Case File, Maryland, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/1/52",
+      "officialTitle": "DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D253, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "8/5/52",
+      "officialTitle": "DOW-UAP-D253, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D254, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "8/5/52",
+      "officialTitle": "DOW-UAP-D254, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/5/52",
+      "officialTitle": "DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D256, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/5/52",
+      "officialTitle": "DOW-UAP-D256, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D257, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/1/52",
+      "officialTitle": "DOW-UAP-D257, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D259, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/7/52",
+      "officialTitle": "DOW-UAP-D259, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D260, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "1952-1953",
+      "officialTitle": "DOW-UAP-D260, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "8/11/52",
+      "officialTitle": "DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D263, Project Blue Book Case File, Virginia, 1952": {
+      "kind": "incidentDate",
+      "value": "8/13/52",
+      "officialTitle": "DOW-UAP-D263, Project Blue Book Case File, Virginia, 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D264, Project Blue Book Case File, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "8/11/52",
+      "officialTitle": "DOW-UAP-D264, Project Blue Book Case File, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/1/52",
+      "officialTitle": "DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/1/52",
+      "officialTitle": "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952": {
+      "kind": "incidentDate",
+      "value": "7/29/52",
+      "officialTitle": "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013": {
+      "kind": "incidentDate",
+      "value": "11/18/13",
+      "officialTitle": "DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013": {
+      "kind": "incidentDate",
+      "value": "12/18/13",
+      "officialTitle": "DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014": {
+      "kind": "incidentDate",
+      "value": "4/23/14",
+      "officialTitle": "DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013": {
+      "kind": "incidentDate",
+      "value": "6/27/13",
+      "officialTitle": "DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014": {
+      "kind": "incidentDate",
+      "value": "4/24/14",
+      "officialTitle": "DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014": {
+      "kind": "incidentDate",
+      "value": "3/26/14",
+      "officialTitle": "DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019": {
+      "kind": "incidentDate",
+      "value": "2/13/19",
+      "officialTitle": "DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014": {
+      "kind": "incidentDate",
+      "value": "4/27/14",
+      "officialTitle": "DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952": {
+      "kind": "incidentDate",
+      "value": "7/1/52",
+      "officialTitle": "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015": {
+      "kind": "incidentDate",
+      "value": "11/23/15",
+      "officialTitle": "FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016": {
+      "kind": "incidentDate",
+      "value": "1/12/16",
+      "officialTitle": "FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016": {
+      "kind": "incidentDate",
+      "value": "1/21/16",
+      "officialTitle": "FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016": {
+      "kind": "incidentDate",
+      "value": "2/3/16",
+      "officialTitle": "FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020": {
+      "kind": "incidentDate",
+      "value": "6/19/20",
+      "officialTitle": "FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022": {
+      "kind": "incidentDate",
+      "value": "3/9/22",
+      "officialTitle": "FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023": {
+      "kind": "incidentDate",
+      "value": "2/2/23",
+      "officialTitle": "FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023": {
+      "kind": "incidentDate",
+      "value": "2/16/23",
+      "officialTitle": "FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023": {
+      "kind": "incidentDate",
+      "value": "3/8/23",
+      "officialTitle": "FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D010, SkyWatch Incident Report, California, 2023": {
+      "kind": "incidentDate",
+      "value": "3/20/23",
+      "officialTitle": "FAA-UAP-D010, SkyWatch Incident Report, California, 2023",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024": {
+      "kind": "incidentDate",
+      "value": "1/29/24",
+      "officialTitle": "FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "FAA-UAP-D012, SkyWatch Incident Report, California, 2024": {
+      "kind": "incidentDate",
+      "value": "9/17/24",
+      "officialTitle": "FAA-UAP-D012, SkyWatch Incident Report, California, 2024",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006": {
+      "kind": "incidentDate",
+      "value": "3/28/06",
+      "officialTitle": "NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
+    },
+    "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004": {
+      "kind": "incidentDate",
+      "value": "3/12/04",
+      "officialTitle": "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004",
+      "sourceUrl": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4"
     }
   },
   "release08Source": {
     "url": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=8v1",
     "sha256": "bae7455d6b5dff3ab84beb22607bc119db27cfb45a2746cec3c39e8a7662b247",
     "records": 43
+  },
+  "release09Source": {
+    "url": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv?release=9v4",
+    "sha256": "d003b03368b9c44d25fbe7c7c3014611b8156d06314656a77dd72e41dced3a52",
+    "records": 81
   }
 }

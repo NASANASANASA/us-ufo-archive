@@ -71,11 +71,11 @@ async function main() {
     for (const match of home.matchAll(/data-record-url="\.\/([^"]+)"/g)) assert.ok(fs.existsSync(path.join(root, lang, match[1], 'index.html')));
     const directory = fs.readFileSync(path.join(root, lang, 'archive-text/index.html'), 'utf8');
     const links = [...directory.matchAll(/class="static-row" href="\.\.\/(records\/[^"]+)"/g)];
-    assert.equal(links.length, 521, lang);
+    assert.equal(links.length, 602, lang);
     for (const match of links) assert.ok(fs.existsSync(path.join(root, lang, match[1], 'index.html')));
     assert.ok(!directory.includes('fonts.googleapis.com'), lang);
   }
-  console.log('Network loading checks passed: storage restrictions, HTTP failures, connection/body timeouts, current-language loading, 13 static fallbacks and 6,773 directory links.');
+  console.log('Network loading checks passed: storage restrictions, HTTP failures, connection/body timeouts, current-language loading, 13 static fallbacks and 7,826 directory links.');
 }
 
 main().catch(error => {console.error(error);process.exitCode=1});

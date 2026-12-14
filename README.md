@@ -115,7 +115,7 @@ The archive is based on public U.S. government release material, especially the 
 
 https://www.war.gov/UFO/
 
-The local mirror includes Releases 01–08: 521 records in 13 languages.
+The local mirror includes Releases 01–09: 602 records in 13 languages.
 Release 06 contains 75 records (September 18, 2026); Release 07 contains
 28 PDF records (October 23, 2026), with no videos. Import details and
 maintenance commands are documented in [Release 06/07 notes](docs/release-06-07.md).

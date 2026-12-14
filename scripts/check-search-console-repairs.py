@@ -34,14 +34,14 @@ for lang in langs:
     archive_path = f'/{lang}/archive-text/'
     archive = (root / lang / 'archive-text/index.html').read_text()
     sections = re.findall(r'<section id="(release-\d+)" class="text-archive-release">(.*?)</section>', archive, re.S)
-    assert len(sections) == 8, lang
+    assert len(sections) == 9, lang
     for section_id, section in sections:
         assert f'href="#{section_id}"' in archive, (lang, section_id)
         count = int(re.search(r'<h2>.*? · (\d+)</h2>', section)[1])
         assert count == len(re.findall(r'class="static-row"', section)), (lang, section_id)
-    assert len(re.findall(r'class="static-row"', archive)) == 521, lang
+    assert len(re.findall(r'class="static-row"', archive)) == 602, lang
     schemas = [json.loads(s) for s in re.findall(r'<script type="application/ld\+json">(.*?)</script>', archive)]
-    assert any(s.get('@type') == 'CollectionPage' and s['mainEntity']['numberOfItems'] == 521 for s in schemas), lang
+    assert any(s.get('@type') == 'CollectionPage' and s['mainEntity']['numberOfItems'] == 602 for s in schemas), lang
     assert any(s.get('@type') == 'BreadcrumbList' for s in schemas), lang
     for page in [root / lang / 'index.html', *(root / lang / 'records').glob('*/index.html')]:
         source = page.read_text()

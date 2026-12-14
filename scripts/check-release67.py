@@ -19,7 +19,7 @@ VERSION = re.search(r"const assetVersion = '([^']+)'", (ROOT / 'scripts/build-st
 LANGS = {'en': None, 'zh-Hans': 'zh-cn', 'zh-Hant': 'zh-tw', 'pl': 'pl', 'nl': 'nl', 'ja': 'ja',
          'es': 'es', 'pt': 'pt', 'ru': 'ru', 'fr': 'fr', 'de': 'de', 'ko': 'ko', 'ar': 'ar'}
 rows = list(csv.DictReader((ROOT / 'assets/uap-data.csv').open(encoding='utf-8-sig')))
-assert len(rows) == 521
+assert len(rows) == 602
 assert collections.Counter(r['Release Date'] for r in rows[375:478]) == {'9/18/2026': 75, '10/23/2026': 28}
 assert collections.Counter(r['Type'] for r in rows[375:478]) == {'PDF': 87, 'VID': 15, 'AUD': 1}
 codes = [r['Title'].split(',')[0] for r in rows]
@@ -73,12 +73,12 @@ for lang, translation in LANGS.items():
                                    ('Incident Location', 'locZh'), ('Image Alt Text', 'altZh')]:
                 assert not rows[index][source].strip() or entry[target].strip(), (lang, index, target)
             assert codes[index] in entry['titleZh'], (lang, index, 'record identifier changed')
-    assert len(list((ROOT / lang / 'records').glob('*/index.html'))) == 521
+    assert len(list((ROOT / lang / 'records').glob('*/index.html'))) == 602
     home = (ROOT / lang / 'index.html').read_text()
     for asset in ('db-data', 'dvids-map', 'i18n-ui', 'site'):
         assert f'{asset}.js?v={VERSION}' in home, (lang, asset, 'stale cache version')
     downloads = (ROOT / lang / 'downloads/index.html').read_text()
-    assert downloads.count('class="release-download-card"') == 8
+    assert downloads.count('class="release-download-card"') == 9
     assert 'href=""' not in downloads and '[undefined]' not in downloads
     for row in rows[375:478]:
         path = ROOT / lang / 'records' / slug(row['Title']) / 'index.html'

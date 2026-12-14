@@ -37,6 +37,10 @@ def protect_translation_literals(text, target='nl'):
 
     if target == 'pl':
         units = {'miles per hour':'mil/h','nautical miles':'mil morskich','nautical mile':'mila morska','square miles':'mil kwadratowych','mph':'mil/h','miles':'mil','mile':'mila','feet':'stóp','foot':'stopa','yards':'jardów','yard':'jard','knots':'węzłów','knot':'węzeł','pounds':'funtów','pound':'funt','inches':'cali'}
+    if target == 'pt':
+        units = {'miles per hour':'milhas por hora','nautical miles':'milhas náuticas','nautical mile':'milha náutica','square miles':'milhas quadradas','mph':'milhas por hora','miles':'milhas','mile':'milha','feet':'pés','foot':'pé','yards':'jardas','yard':'jarda','knots':'nós','knot':'nó','pounds':'libras','pound':'libra','inches':'polegadas'}
+    if target == 'ja':
+        units = {'miles per hour':'マイル毎時','nautical miles':'海里','nautical mile':'海里','square miles':'平方マイル','mph':'マイル毎時','miles':'マイル','mile':'マイル','feet':'フィート','foot':'フィート','yards':'ヤード','yard':'ヤード','knots':'ノット','knot':'ノット','pounds':'ポンド','pound':'ポンド','inches':'インチ'}
 
     def save(value):
         token = f'ZXQ{len(protected)}QXZ'
@@ -74,7 +78,22 @@ def translate(value, target):
             if cached is not None:
                 translated.append(cached)
                 continue
-            request_text, restore = protect_translation_literals(chunk, target) if target in ('nl','pl') else (chunk, lambda v: v)
+            if target in ('nl', 'pl', 'pt', 'ja'):
+                request_text, restore = protect_translation_literals(chunk, target)
+            else:
+                # Agency/record identifiers are links between the translated
+                # catalogue and the originals, and must never be translated.
+                literals = {}
+                def save_literal(match):
+                    token = f'ZXQ{len(literals)}QXZ'
+                    literals[token] = match[0]
+                    return token
+                request_text = re.sub(r'\b[A-Z]+-UAP-[A-Z0-9]+|\bF-\d+[A-Z]?\b|\b\d{4}Z\b', save_literal, chunk)
+                def restore(value):
+                    for token in literals:
+                        if len(re.findall(token, value, re.I)) != 1:
+                            raise ValueError('Translation changed a protected identifier')
+                    return re.sub(r'ZXQ\d+QXZ', lambda m: literals[m[0].upper()], value, flags=re.I)
             query = urllib.parse.urlencode({'client': 'dict-chrome-ex', 'sl': 'en', 'tl': target,
                                             'dt': 't', 'q': request_text})
             for attempt in range(6):
@@ -89,6 +108,17 @@ def translate(value, target):
                         CACHE[cache_key] = value
                     time.sleep(0.6)
                     break
+                except ValueError:
+                    # A long result can omit a placeholder. Retry smaller
+                    # sentence groups instead of accepting changed quantities.
+                    boundaries = [m.end() for m in re.finditer(r'(?<=[.!?])\s+(?=[A-Z])', chunk)]
+                    if len(chunk) > 400 and boundaries:
+                        split = min(boundaries, key=lambda n: abs(n - len(chunk) / 2))
+                        translated.append(translate(chunk[:split], target) + ' ' + translate(chunk[split:], target))
+                        break
+                    if attempt == 5:
+                        raise
+                    time.sleep(2 ** attempt)
                 except Exception:
                     if attempt == 5:
                         raise
@@ -125,9 +155,20 @@ def main():
     tasks = [(name, index, row) for name in TARGETS for index, row in enumerate(records)
              if row['Release Date'] in args.dates and not datasets[name][index]]
     print(f'Translating {len(tasks)} records', flush=True)
+    failures = []
+    def attempt(task):
+        try:
+            work(task)
+        except Exception as error:
+            name, index, _ = task
+            with lock:
+                failures.append((name, index))
+                print(f'FAILED {name} {index}: {type(error).__name__}: {error}', flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as executor:
-        for result in executor.map(work, tasks):
+        for result in executor.map(attempt, tasks):
             pass
+    if failures:
+        raise SystemExit(f'{len(failures)} records need a retry: {failures}')
 
 
 if __name__ == '__main__':

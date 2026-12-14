@@ -38,5 +38,8 @@ window.UAP_OFFICIAL_VIDEO_DOWNLOADS = {
   "1017802": "https://d34w7g4gy10iej.cloudfront.net/video/2608/DOD_111887439/DOD_111887439.mp4",
   "1017803": "https://d34w7g4gy10iej.cloudfront.net/video/2608/DOD_111887446/DOD_111887446.mp4",
   "1017805": "https://d34w7g4gy10iej.cloudfront.net/video/2608/DOD_111887456/DOD_111887456.mp4",
-  "1017806": "https://d34w7g4gy10iej.cloudfront.net/video/2608/DOD_111887460/DOD_111887460.mp4"
+  "1017806": "https://d34w7g4gy10iej.cloudfront.net/video/2608/DOD_111887460/DOD_111887460.mp4",
+  "1032655": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206708/DOD_112206708.mp4",
+  "1032660": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206725/DOD_112206725.mp4",
+  "1032662": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206747/DOD_112206747.mp4"
 };
