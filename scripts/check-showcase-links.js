@@ -10,7 +10,8 @@ const initializer = source => source.slice(source.indexOf('  function initShowca
 assert.equal(initializer(current),initializer(previous), 'Existing carousel interactions remain unchanged');
 assert.equal(current.slice(current.indexOf('  function renderModalAd(')),previous.slice(previous.indexOf('  function renderModalAd(')));
 const codes = source => JSON.parse(source.match(/const curatedShowcaseCodes=(\{[\s\S]*?\n  \});/)[1]);
-for(const [release,selected] of Object.entries(codes(previous))) assert.deepEqual(codes(current)[release],selected,release);
+for(const [release,selected] of Object.entries(codes(previous))) if(release!=='RELEASE 09') assert.deepEqual(codes(current)[release],selected,release);
+assert.deepEqual(codes(current)['RELEASE 09'], ['DOWUAPD276','NARAUAPD001','DOWUAPD250','DOWUAPD267','FAAUAPD003']);
 assert.equal(Object.keys(codes(current)).length,9);
 const byCode = new Map();
 for (const dir of fs.readdirSync(path.join(root,'en/records'))) {
